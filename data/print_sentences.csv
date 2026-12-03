@@ -9,7 +9,7 @@ can7,Mankey,jump on a box.,can,will
 can8,Psyduck,see a fish.,can,will
 will1,Snorlax,sleep all day.,will,can
 will2,Eevee,play with me.,will,can
-will3,Charmander,help us.,will,can
+will3,Charmander,help us.,will,can said
 will4,Bulbasaur,eat a berry.,will,can
 will5,Meowth,look for coins.,will,can
 will6,Vulpix,run home.,will,can
@@ -17,17 +17,17 @@ will7,Magikarp,jump up.,will,can
 run1,Ponyta can,fast.,run,jump go play eat see look help swim fly sleep sing dig like
 run2,Rapidash will,in a race.,run,jump go play eat see look help swim fly sleep sing dig like
 run3,Let's,with Growlithe.,run,jump go play eat see look help swim fly sleep sing dig like
-run4,Rattata likes to,a lot.,run,jump go play eat see look help swim fly sleep sing dig like
+run4,Rattata will,and hide.,run,jump go play eat see look help swim fly sleep sing dig like
 run5,Rattata can,to the tree.,run,jump go play eat see look help swim fly sleep sing dig like
 jump1,Poliwag can,high.,jump,run go play eat see look help swim fly sleep sing dig like
 jump2,Mankey will,over a log.,jump,run go play eat see look help swim fly sleep sing dig like
-jump3,Let's,like Hitmonlee!,jump,run go play eat see look help swim fly sleep sing dig like
+jump3,Let's,like Poliwag!,jump,run go play eat see look help swim fly sleep sing dig like
 jump4,Pikachu can,on the bed.,jump,run go play eat see look help swim fly sleep sing dig like
-jump5,Seel likes to,in snow.,jump,run go play eat see look help swim fly sleep sing dig like
+jump5,Poliwag will,in the pond.,jump,run go play eat see look help swim fly sleep sing dig like
 go1,Let's,"home, Oddish.",go,run jump play eat see look help swim fly sleep sing dig like
 go2,Vulpix will,to the park.,go,run jump play eat see look help swim fly sleep sing dig like
 go3,Can Clefairy,to the moon?,go,run jump play eat see look help swim fly sleep sing dig like
-go4,Lapras will,on the sea.,go,run jump play eat see look help swim fly sleep sing dig like
+go4,Lapras will,out to sea.,go,run jump play eat see look help swim fly sleep sing dig like
 go5,Abra can,far away.,go,run jump play eat see look help swim fly sleep sing dig like
 play1,Let's,"a game, Abra.",play,run jump go eat see look help swim fly sleep sing dig like
 play2,Can Jigglypuff,with us?,play,run jump go eat see look help swim fly sleep sing dig like
@@ -41,17 +41,17 @@ eat4,Psyduck likes to,fish.,eat,run jump go play see look help swim fly sleep si
 eat5,Can Clefairy,a cake?,eat,run jump go play see look help swim fly sleep sing dig like
 see1,Can Psyduck,the moon?,see,run jump go play eat look help swim fly sleep sing dig like
 see2,Meowth can,in the dark.,see,run jump go play eat look help swim fly sleep sing dig like
-see3,Let's,Mew!,see,run jump go play eat look help swim fly sleep sing dig like
+see3,Let's go,Mew!,see,run jump go play eat look help swim fly sleep sing dig like
 see4,I can,Dragonite.,see,run jump go play eat look help swim fly sleep sing dig like
 see5,Can you,Pidgey?,see,run jump go play eat look help swim fly sleep sing dig like
 look1,Come and,at Mew!,look,run jump go play eat see help swim fly sleep sing dig like
 look2,Let's,for Pikachu.,look,run jump go play eat see help swim fly sleep sing dig like
-look3,Ditto will,like you.,look,run jump go play eat see help swim fly sleep sing dig like
-look4,Staryu likes to,at you.,look,run jump go play eat see help swim fly sleep sing dig like
+look3,Ditto will,like you.,look,run jump go play eat see help swim fly sleep sing dig like not
+look4,Venonat likes to,at you.,look,run jump go play eat see help swim fly sleep sing dig like
 look5,Can we,at Onix?,look,run jump go play eat see help swim fly sleep sing dig like
 help1,Chansey will,you.,help,run jump go play eat see look swim fly sleep sing dig like
 help2,Can Machop,me?,help,run jump go play eat see look swim fly sleep sing dig like
-help3,Let's,Slowpoke!,help,run jump go play eat see look swim fly sleep sing dig like
+help3,Let's,Slowpoke up!,help,run jump go play eat see look swim fly sleep sing dig like
 help4,Squirtle can,us.,help,run jump go play eat see look swim fly sleep sing dig like
 help5,Kadabra likes to,us.,help,run jump go play eat see look swim fly sleep sing dig like
 swim1,Squirtle can,fast.,swim,run jump go play eat see look help fly sleep sing dig like
@@ -67,11 +67,11 @@ fly5,Can Butterfree,to me?,fly,run jump go play eat see look help swim sleep sin
 sleep1,Snorlax will,all day.,sleep,run jump go play eat see look help swim fly sing dig like
 sleep2,Let's,"now, Drowzee.",sleep,run jump go play eat see look help swim fly sing dig like
 sleep3,Slowpoke likes to,a lot.,sleep,run jump go play eat see look help swim fly sing dig like
-sleep4,Can Jigglypuff,now?,sleep,run jump go play eat see look help swim fly sing dig like
+sleep4,Jigglypuff makes us,.,sleep,run jump go play eat see look help swim fly sing dig like
 sleep5,Eevee can,in my bed.,sleep,run jump go play eat see look help swim fly sing dig like
 sing1,Jigglypuff will,a song.,sing,run jump go play eat see look help swim fly sleep dig like
-sing2,Let's,with Lapras.,sing,run jump go play eat see look help swim fly sleep dig like
-sing3,Can Clefairy,too?,sing,run jump go play eat see look help swim fly sleep dig like
+sing2,Lapras will,us a song.,sing,run jump go play eat see look help swim fly sleep dig like
+sing3,Can Clefairy,a song?,sing,run jump go play eat see look help swim fly sleep dig like
 sing4,Pikachu likes to,for us.,sing,run jump go play eat see look help swim fly sleep dig like
 sing5,Chansey can,to us.,sing,run jump go play eat see look help swim fly sleep dig like
 dig1,Diglett can,a hole.,dig,run jump go play eat see look help swim fly sleep sing like
@@ -89,8 +89,8 @@ big2,Look at that,Gyarados!,big,little red blue hot happy funny good yellow gree
 big3,Snorlax is so,.,big,little red blue hot happy funny good yellow green sad cold
 little1,Caterpie is very,.,little,big red blue hot happy funny good yellow green sad cold
 little2,Weedle is a,bug.,little,big red blue hot happy funny good yellow green sad cold
-little3,Pikachu is so,.,little,big red blue hot happy funny good yellow green sad cold
-red1,Charmander is very,.,red,big little blue hot happy funny good yellow green sad cold
+little3,Pikachu is,", not big.",little,big red blue hot happy funny good yellow green sad cold
+red1,Charmeleon is,.,red,big little blue hot happy funny good yellow green sad cold up down in out here away
 red2,Krabby has,claws.,red,big little blue hot happy funny good yellow green sad cold one two three the my your
 red3,Look at the,Magikarp!,red,big little blue hot happy funny good yellow green sad cold one two three
 blue1,Squirtle is so,.,blue,big little red hot happy funny good yellow green sad cold
@@ -98,28 +98,28 @@ blue2,Lapras swims in the,sea.,blue,big little red hot happy funny good yellow g
 blue3,Look at the,Poliwag!,blue,big little red hot happy funny good yellow green sad cold one two three
 hot1,Charmander is so,.,hot,big little red blue happy funny good yellow green sad cold
 hot2,Magmar is very,.,hot,big little red blue happy funny good yellow green sad cold
-hot3,Ponyta has a,mane.,hot,big little red blue happy funny good yellow green sad cold
+hot3,Ponyta's fire is very,.,hot,big little red blue happy funny good yellow green sad cold
 happy1,Pikachu is so,.,happy,big little red blue hot funny good yellow green sad cold
-happy2,Clefairy is very,.,happy,big little red blue hot funny good yellow green sad cold
+happy2,Clefairy smiles. It is,.,happy,big little red blue hot funny good yellow green sad cold up down in out here away
 happy3,Eevee is a,pal.,happy,big little red blue hot funny good yellow green sad cold
-funny1,Psyduck is so,.,funny,big little red blue hot happy good yellow green sad cold
-funny2,Slowbro is very,.,funny,big little red blue hot happy good yellow green sad cold
+funny1,Psyduck makes a,face.,funny,big little red blue hot happy good yellow green sad cold
+funny2,Slowbro tells a,joke.,funny,big little red blue hot happy good yellow green sad cold
 funny3,Slowpoke is a,pal.,funny,big little red blue hot happy good yellow green sad cold
-good1,Chansey is very,.,good,big little red blue hot happy funny yellow green sad cold
+good1,Chansey is a,nurse.,good,big little red blue hot happy funny yellow green sad cold
 good2,Growlithe is a,pup.,good,big little red blue hot happy funny yellow green sad cold
-good3,Squirtle is so,.,good,big little red blue hot happy funny yellow green sad cold
+good3,Squirtle helps us. It is,.,good,big little red blue hot happy funny yellow green sad cold up down in out here away
 yellow1,Pikachu is very,.,yellow,big little red blue hot happy funny good green sad cold
 yellow2,Psyduck is so,.,yellow,big little red blue hot happy funny good green sad cold
 yellow3,Look at the,Abra!,yellow,big little red blue hot happy funny good green sad cold one two three
-green1,Bulbasaur is so,.,green,big little red blue hot happy funny good yellow sad cold
+green1,Bulbasaur has a,bulb.,green,big little red blue hot happy funny good yellow sad cold
 green2,Caterpie is a,bug.,green,big little red blue hot happy funny good yellow sad cold
 green3,Look at the,Bulbasaur!,green,big little red blue hot happy funny good yellow sad cold one two three
-sad1,Eevee misses Ash. It is,.,sad,big little red blue hot happy funny good yellow green cold
+sad1,Eevee misses you. It is,.,sad,big little red blue hot happy funny good yellow green cold up down in out here away
 sad2,Pikachu cries. It is so,.,sad,big little red blue hot happy funny good yellow green cold
 sad3,Do not be,", Eevee.",sad,big little red blue hot happy funny good yellow green cold up down in out here away
 cold1,Articuno is very,.,cold,big little red blue hot happy funny good yellow green sad
 cold2,Seel likes the,sea.,cold,big little red blue hot happy funny good yellow green sad
-cold3,Seel lives where it is,.,cold,big little red blue hot happy funny good yellow green sad
+cold3,Seel swims in,water.,cold,big little red blue hot happy funny good yellow green sad the my your this
 up1,Pidgey flies,high.,up,down in out here away
 up2,Butterfree flew,!,up,down in out here away
 up3,"Abra, look",!,up,down in out here away
@@ -139,7 +139,7 @@ away1,Zubat flew,.,away,up down in out here
 away2,Magikarp swam,.,away,up down in out here
 away3,Ekans went,.,away,up down in out here
 my1,Squirtle is,friend.,my,your the this one
-my2,I love,Eevee.,my,your the this one
+my2,Eevee sleeps on,bed.,my,your the this one
 my3,Pikachu sits on,hat.,my,your the this one
 your1,Is Psyduck,pal?,your,my the this
 your2,Meowth took,coin!,your,my the this one
@@ -147,7 +147,7 @@ your3,Can Pikachu ride in,bag?,your,my the this one
 the1,Ash and Pikachu saw,moon.,the,my your this one
 the2,Lapras swims in,sea.,the,my your this one
 the3,Look at,big Onix!,the,my your this one
-this1,Is,Mew?,this,my your the
+this1,Is,Mew's hat?,this,my your the
 this2,Pikachu likes,toy.,this,my your the one
 this3,Is,Pikachu's ball?,this,my your the
 we1,Can,see Mew now?,we,they you
@@ -158,7 +158,7 @@ they2,Can,see Onix?,they,we you
 they3,Do,like Pikachu?,they,we you
 you1,Can,see Psyduck?,you,we they
 you2,Do,like Snorlax?,you,we they
-you3,"Pikachu, I see",!,you,we they
+you3,"Pikachu, I see",!,you,we they one two three
 is1,Snorlax,very big.,is,was are
 is2,Charmander,hot.,is,was are
 is3,Pikachu,yellow.,is,was are
@@ -166,7 +166,7 @@ was1,Pidgey,up high.,was,is are
 was2,Eevee,in my bed.,was,is are
 was3,Eevee,so happy.,was,is are
 are1,Pidgey and Spearow,birds.,are,is was
-are2,Oddish and Gloom,green.,are,is was
+are2,Oddish and Gloom,plants.,are,is was
 are3,Ekans and Arbok,long.,are,is was
 has1,Squirtle,a shell.,has,is was
 has2,Eevee,a long tail.,has,is was
@@ -179,36 +179,36 @@ not3,Magikarp can,fly.,not,
 not4,Slowpoke is,quick.,not,
 not5,Onix is,little.,not,
 said1,Ash,hi to Pikachu.,said,
-said2,Meowth,it is time.,said,
+said2,Meowth,he wants coins.,said,
 said3,Pikachu,"""Pika!""",said,
 said4,Misty,hi to Psyduck.,said,
 said5,Brock,Onix is big.,said,
 one1,Rhyhorn has,horn.,one,two three the my your this
-one2,Magikarp is just,fish.,one,two three the my your this
+one2,Goldeen has,horn.,one,two three the my your this
 one3,I see,Pidgey.,one,two three the my your this
 two1,Doduo has,heads.,two,one three the my your
 two2,Pikachu has,red cheeks.,two,one three the my your
 two3,Magnemite has,magnets.,two,one three the my your
 three1,Dodrio has,heads.,three,one two the my your
-three2,Dugtrio is,Diglett.,three,one two
-three3,Count to,", Pikachu!",three,one two
+three2,Dugtrio has,heads.,three,one two the my your
+three3,"One, two,","! Go, Pikachu!",three,one two
 and1,Pikachu,Eevee play.,and,
 and2,Psyduck,Goldeen swim.,and,
 and3,Squirtle,Psyduck swim.,and,
-and4,Oddish,Gloom grow.,and,
+and4,Oddish,Gloom like rain.,and,
 can9,The dog,run fast.,can,will
 can10,The bird,fly away.,can,will
 can11,Dad,help me.,can,will said
 can12,The fish,swim.,can,will
 can13,You,play with me.,can,will
-will8,Mom,make lunch.,will,can
+will8,Mom,make lunch.,will,can said
 will9,We,go to school.,will,can
 will10,The cat,sleep on the bed.,will,can
 will11,She,read a book.,will,can
 will12,The baby,eat soon.,will,can
 run6,The dog can,fast.,run,jump go play eat see look help swim fly sleep sing dig like
 run7,Let's,to the park.,run,jump go play eat see look help swim fly sleep sing dig like
-run8,My cat likes to,.,run,jump go play eat see look help swim fly sleep sing dig like
+run8,My cat will,after a ball.,run,jump go play eat see look help swim fly sleep sing dig like
 jump6,The frog can,high.,jump,run go play eat see look help swim fly sleep sing dig like
 jump7,Let's,in the pool.,jump,run go play eat see look help swim fly sleep sing dig like
 jump8,Kids like to,rope.,jump,run go play eat see look help swim fly sleep sing dig like
@@ -238,7 +238,7 @@ fly7,The kite will,high.,fly,run jump go play eat see look help swim sleep sing 
 fly8,Let's,a kite.,fly,run jump go play eat see look help swim sleep sing dig like
 sleep6,The baby will,now.,sleep,run jump go play eat see look help swim fly sing dig like
 sleep7,Cats like to,.,sleep,run jump go play eat see look help swim fly sing dig like
-sleep8,It is time to,.,sleep,run jump go play eat see look help swim fly sing dig like
+sleep8,It is night. Time to,.,sleep,run jump go play eat see look help swim fly sing dig like
 sing6,Let's,a song.,sing,run jump go play eat see look help swim fly sleep dig like
 sing7,Birds like to,.,sing,run jump go play eat see look help swim fly sleep dig like
 sing8,Can you,for us?,sing,run jump go play eat see look help swim fly sleep dig like
@@ -252,23 +252,23 @@ big4,The elephant is very,.,big,little red blue hot happy funny good yellow gree
 big5,That is a,truck.,big,little red blue hot happy funny good yellow green sad cold
 little4,The mouse is so,.,little,big red blue hot happy funny good yellow green sad cold
 little5,I have a,sister.,little,big red blue hot happy funny good yellow green sad cold
-red4,I have a,hat.,red,big little blue hot happy funny good yellow green sad cold
+red4,A fire truck is,.,red,big little blue hot happy funny good yellow green sad cold up down in out here away
 red5,Stop at the,light.,red,big little blue hot happy funny good yellow green sad cold
 blue4,The sky is so,.,blue,big little red hot happy funny good yellow green sad cold
-blue5,I have a,cup.,blue,big little red hot happy funny good yellow green sad cold
+blue5,My jeans are,.,blue,big little red hot happy funny good yellow green sad cold up down in out here away
 hot4,The sun is very,.,hot,big little red blue happy funny good yellow green sad cold
 hot5,The soup is so,.,hot,big little red blue happy funny good yellow green sad cold
-happy4,I am so,.,happy,big little red blue hot funny good yellow green sad cold
+happy4,I got a gift! I am so,.,happy,big little red blue hot funny good yellow green sad cold
 happy5,Have a,day!,happy,big little red blue hot funny good yellow green sad cold
 funny4,The clown is very,.,funny,big little red blue hot happy good yellow green sad cold
 funny5,That is a,joke.,funny,big little red blue hot happy good yellow green sad cold
 good4,This cake is so,.,good,big little red blue hot happy funny yellow green sad cold
 good5,You are a,friend.,good,big little red blue hot happy funny yellow green sad cold
-yellow4,A banana is so,.,yellow,big little red blue hot happy funny good green sad cold
-yellow5,I have a,duck.,yellow,big little red blue hot happy funny good green sad cold
+yellow4,A banana is,.,yellow,big little red blue hot happy funny good green sad cold up down in out here away
+yellow5,A lemon is,.,yellow,big little red blue hot happy funny good green sad cold up down in out here away
 green4,The grass is so,.,green,big little red blue hot happy funny good yellow sad cold
 green5,The frog is very,.,green,big little red blue hot happy funny good yellow sad cold
-sad4,The puppy is so,.,sad,big little red blue hot happy funny good yellow green cold
+sad4,The puppy cries. It is,.,sad,big little red blue hot happy funny good yellow green cold up down in out here away
 sad5,Why are you so,?,sad,big little red blue hot happy funny good yellow green cold
 cold4,Ice is very,.,cold,big little red blue hot happy funny good yellow green sad
 cold5,The snow is so,.,cold,big little red blue hot happy funny good yellow green sad
@@ -285,7 +285,7 @@ here5,Put the box,.,here,up down in out away
 away4,The bird flew,.,away,up down in out here
 away5,The car drove,.,away,up down in out here
 my4,This is,cat.,my,your the this one
-my5,I love,mom.,my,your the this one
+my5,I give,mom a hug.,my,your the this one
 your4,Is this,hat?,your,my the this one
 your5,Wash,hands.,your,my the this one two three
 the4,Look at,sky.,the,my your this one
@@ -317,8 +317,8 @@ one4,I have,cat.,one,two three the my your this
 one5,There is,cookie left.,one,two three the my your this
 two4,I see,birds.,two,one three the my your
 two5,We have,dogs.,two,one three the my your
-three4,I am,years old.,three,one two
-three5,Count to,.,three,one two
+three4,We eat,meals a day.,three,one two
+three5,A triangle has,sides.,three,one two
 and5,Mom,Dad sing.,and,
 and6,Cats,dogs play.,and,
 and7,I like bread,jam.,and,

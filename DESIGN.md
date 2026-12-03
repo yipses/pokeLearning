@@ -190,7 +190,7 @@ a two-word name breaks only between words.
   - **Cards:** white with a 2px `line` edge instead of a shadow, so they print.
   - **Answer boxes and writing lines** use `line-strong`.
   - **Text** is never lighter than `ink-soft`, and every page reads in grayscale.
-  - **Trail colours:** Adding and Story problems are berry, Taking away and Pokémon names are sky, Missing words is violet. They appear only on the eyebrow, the round badge and the question numbers.
+  - **Trail colours:** Adding and taking away, and Story problems, are berry; Pokémon names is sky; Missing words is violet. They appear only on the eyebrow, the round badge and the question numbers.
   - **Names are traced in the Writing trail's letter shapes**, never in an outlined font.
   - **Fit:** nothing may overflow its card, checked on 200 sets per sheet.
 
