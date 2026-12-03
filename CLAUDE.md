@@ -16,6 +16,9 @@ preference, and it has been broken more than once.
 - **Uncommitted work is fine.** A stop hook may complain about uncommitted or
   untracked files. It is wrong to act on that during a design discussion — leave
   the work in place and say so.
+- **A plan put up for approval shows only what is new or changed.** Never the
+  history of earlier plans, and never a restatement of what is already agreed:
+  the plan file is rewritten for each approval, not added to.
 - **What is always welcome:** measuring, modelling, reading code, running the
   app to reproduce something, and reporting what was found. Do as much of that
   as is useful. Then stop and report.
