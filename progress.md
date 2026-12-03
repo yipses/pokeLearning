@@ -1363,6 +1363,21 @@ A first draft, "Jigglypuff is ___ when we nap.", was 33 characters; the length c
 
 Build 140.
 
+## Phase 123 — four pages, and a teacher's review of the wording
+
+- **Combined maths page.** Adding and Taking away are now one page: 12 of each, in 3 × 4 grids, each half easy to hard. A set is 4 pages (Maths, Story problems, Pokémon names, Missing words). On the Sheets screen it is one switch carrying both halves' choices.
+- **Teacher review.** At the owner's request, an independent reviewer, briefed as a grade 1 teacher, read all 323 Missing words sentences and 100 stories. It flagged 47 sentences and 14 stories, and their rewrites were applied:
+  - **Wrong about the Pokémon:** "Oddish and Gloom are green".
+  - **Vague:** "Is ___ Mew?", "Count to ___", "I am ___ years old".
+  - **Two right answers in a box:** "I love ___ mom" also takes "you". Several identical sentences had different answers (e.g. "Pikachu is so ___" for both little and happy).
+  - **Colour and feeling blanks with no clue:** "I have a ___ hat" became "A fire truck is ___".
+  - **Missing `also_fits` words:** "said" in "Mom ___ make lunch", "not" in "Ditto will ___ like you".
+  - **Stories:** two named Pokémon could be the same one; "sees stars" was added up; nobody now eats 20 apples; buried bones and dropped apples no longer count as "left"; plainer words.
+- **New `also_fits` rule:** a sentence ending "is ___." or "are ___." also takes a place word.
+- **Checks:** 800 sets pass the rules with nothing overflowing, and a set prints as 4 pages. Both sheet tabs are updated.
+
+Build 141.
+
 ## Doc roles
 
 - `Overview.md` — what the app does today. No history, no status, no plans.

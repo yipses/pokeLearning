@@ -2689,7 +2689,9 @@
   }
 
   /* Adding and Taking away: 3 × 6, a white card per fact. */
-  .pl-facts{ height:100%; display:grid; grid-template-columns:repeat(3, 1fr); grid-template-rows:repeat(6, 1fr); gap:12px; }
+  .pl-maths{ height:100%; display:grid; grid-template-rows:auto 1fr auto 1fr; gap:8px; }
+  .pl-half-label{ display:flex; align-items:center; font-size:20px; font-weight:900; margin-top:4px; }
+  .pl-facts{ min-height:0; display:grid; grid-template-columns:repeat(3, 1fr); grid-template-rows:repeat(4, 1fr); gap:10px; }
   .pl-fact{
     display:flex; align-items:center; justify-content:center; gap:10px; min-width:0; overflow:hidden;
     border:2px solid var(--line); border-radius:16px; font-size:28px; font-weight:900; white-space:nowrap;
@@ -3139,7 +3141,7 @@
    BUMP APP_BUILD (and the date) ON EVERY CHANGE THAT SHIPS — a stale number is
    worse than none, because the whole point is telling a cached copy apart from
    a fresh one. Build 1 was PR #1, build 2 was PR #2, build 3 added this card. */
-const APP_BUILD = 140;
+const APP_BUILD = 141;
 const APP_BUILD_DATE = "22 Nov 2026";
 
 /* Staging is the same app served under /staging/ (main branch); the real site is
@@ -9470,9 +9472,8 @@ const PL_PRINT_SENTENCE_MAX = 32;   // characters with the blank: one line at 28
 const PL_PRINT_BLANK = "______";    // what a blank counts as when measuring a sentence
 const PL_PRINT_TRIES = 50;
 const PL_PRINT_DEFAULTS = {
-  on: { add:true, sub:true, story:true, names:true, words:true },
-  add: { max:20, doubles:true, make10:true },
-  sub: { max:20, zero:true },
+  on: { maths:true, story:true, names:true, words:true },
+  maths: { addMax:20, doubles:true, make10:true, subMax:20, zero:true },
   story: { op:"mixed", max:20 },
   names: { list:"mixed" },
 };
@@ -9552,9 +9553,10 @@ function plPrintSaveSettings(){
   try{ localStorage.setItem(PL_PRINT_SETTINGS_KEY, JSON.stringify(plPrintSettings)); }catch(e){}
 }
 
-/* ---- Adding and Taking away ----
-   18 facts in 3 columns × 6 rows, easy to hard: with a top of 20, the first two
-   rows have answers (or starting numbers) up to 10 and the rest above it. With a
+/* ---- Adding and Taking away, on one page ----
+   12 adding facts, then 12 taking away, each in 3 columns × 4 rows and easy to
+   hard: with a top of 20, the first two rows of each have answers (or starting
+   numbers) up to 10 and the rest above it. With a
    top of 10, the facts are sorted by size and shuffled within each row. At most
    two facts with a 0, and a fact never appears twice — 3 + 5 and 5 + 3 count as
    the same fact. */
@@ -9578,6 +9580,7 @@ function plPrintPickFacts(rng, pools, ok){
   }
   return out;
 }
+const PL_PRINT_FACTS = 12, PL_PRINT_EASY = 6;   // per half: 4 rows of 3, the first 2 easy
 function plPrintAddGenerate(rng, s, relax){
   const all = [];
   for(let a = 0; a <= s.max; a++) for(let b = 0; a + b <= s.max; b++){
@@ -9593,11 +9596,11 @@ function plPrintAddGenerate(rng, s, relax){
   if(s.doubles && !relax) want.push([all.filter(f => f.a === f.b && f.a > 0 && f.ans <= 10), 2]);
   if(s.make10 && !relax) want.push([all.filter(f => f.ans === 10 && f.a !== f.b && !zeros(f)), 2]);
   const big = s.max > 10;
-  const easyN = big ? 6 : 18;
+  const easyN = big ? PL_PRINT_EASY : PL_PRINT_FACTS;
   const wantN = want.reduce((n, w) => n + w[1], 0);
   const pools = [...want, [all.filter(f => f.ans <= 10), easyN - wantN]];
   // A 0 only in the easy rows: "0 + 17" is a reading trick, not an addition.
-  if(big) pools.push([all.filter(f => f.ans > 10 && !zeros(f)), 12]);
+  if(big) pools.push([all.filter(f => f.ans > 10 && !zeros(f)), PL_PRINT_FACTS - PL_PRINT_EASY]);
   const picked = plPrintPickFacts(rng, pools, (f, out) => !zeros(f) || out.filter(zeros).length < 2);
   if(!picked) return null;
   if(!big) return plPrintFactRows(rng, picked, f => f.ans);
@@ -9612,7 +9615,8 @@ function plPrintSubGenerate(rng, s, relax){
   }
   const zeroAns = f => f.ans === 0, zeroB = f => f.b === 0;
   const big = s.max > 10;
-  const pools = big ? [[all.filter(f => f.a <= 10), 6], [all.filter(f => f.a > 10 && f.b > 0 && f.ans > 0), 12]] : [[all, 18]];
+  const pools = big ? [[all.filter(f => f.a <= 10), PL_PRINT_EASY], [all.filter(f => f.a > 10 && f.b > 0 && f.ans > 0), PL_PRINT_FACTS - PL_PRINT_EASY]]
+                    : [[all, PL_PRINT_FACTS]];
   const picked = plPrintPickFacts(rng, pools,
     (f, out) => (!zeroAns(f) || out.filter(zeroAns).length < 2) && (!zeroB(f) || out.filter(zeroB).length < 2));
   if(!picked) return null;
@@ -9623,7 +9627,7 @@ function plPrintSubGenerate(rng, s, relax){
 /* The rules, checked on the finished page. Shared by both fact sheets. */
 function plPrintFactCheck(items, s, relax, sub){
   const bad = [];
-  if(!items || items.length !== 18) return ["not 18 facts"];
+  if(!items || items.length !== PL_PRINT_FACTS) return [`not ${PL_PRINT_FACTS} facts`];
   const keys = new Set();
   items.forEach((f, i) => {
     if(sub ? (f.ans !== f.a - f.b || f.ans < 0 || f.a > s.max) : (f.ans !== f.a + f.b || f.ans > s.max)) bad.push(`fact ${i + 1} out of range`);
@@ -9645,17 +9649,37 @@ function plPrintFactCheck(items, s, relax, sub){
   if(!relax){
     const size = sub ? (f => f.a) : (f => f.ans);
     if(s.max > 10){
-      if(items.slice(0, 6).some(f => size(f) > 10) || items.slice(6).some(f => size(f) <= 10)) bad.push("not easy to hard");
+      if(items.slice(0, PL_PRINT_EASY).some(f => size(f) > 10) || items.slice(PL_PRINT_EASY).some(f => size(f) <= 10)) bad.push("not easy to hard");
     } else {
-      for(let r = 3; r < 18; r += 3)
+      for(let r = 3; r < PL_PRINT_FACTS; r += 3)
         if(Math.max(...items.slice(r - 3, r).map(size)) > Math.min(...items.slice(r, r + 3).map(size))) bad.push("not easy to hard");
     }
   }
   return bad;
 }
-function plPrintFactBody(items){
+/* The combined page: its settings are flat (addMax, subMax, …), so each half
+   gets its own view of them. */
+const plPrintAddSettings = s => ({ max: s.addMax, doubles: s.doubles, make10: s.make10 });
+const plPrintSubSettings = s => ({ max: s.subMax, zero: s.zero });
+function plPrintMathsGenerate(rng, s, relax){
+  const add = plPrintAddGenerate(rng, plPrintAddSettings(s), relax);
+  const sub = add && plPrintSubGenerate(rng, plPrintSubSettings(s), relax);
+  return add && sub ? { add, sub } : null;
+}
+function plPrintMathsCheck(items, s, relax){
+  if(!items) return ["no page"];
+  return [...plPrintFactCheck(items.add, plPrintAddSettings(s), relax, false).map(x => "adding: " + x),
+          ...plPrintFactCheck(items.sub, plPrintSubSettings(s), relax, true).map(x => "taking away: " + x)];
+}
+function plPrintFactGrid(items){
   return `<div class="pl-facts">${items.map(f =>
     `<div class="pl-fact"><span class="pl-sum">${f.a} ${f.op} ${f.b} =</span><span class="pl-box"></span></div>`).join("")}</div>`;
+}
+function plPrintMathsBody(items){
+  return `<div class="pl-maths">
+    <div class="pl-half-label"><span class="pl-num">+</span>Adding</div>${plPrintFactGrid(items.add)}
+    <div class="pl-half-label"><span class="pl-num">−</span>Taking away</div>${plPrintFactGrid(items.sub)}
+  </div>`;
 }
 
 /* ---- Story problems ----
@@ -9846,14 +9870,10 @@ function plPrintWordsBody(items){
 
 /* ---- the registry ---- */
 const plPrintSheets = [
-  { id:"add", title:"Adding", topic:"Maths", trail:"berry", icon:"addsub",
-    instruction:"Add the numbers. Write the answer in the box.",
-    generate: plPrintAddGenerate, check: (it, s, r) => plPrintFactCheck(it, s, r, false),
-    renderBody: plPrintFactBody },
-  { id:"sub", title:"Taking away", topic:"Maths", trail:"sky", icon:"addsub",
-    instruction:"Take away. Write the answer in the box.",
-    generate: plPrintSubGenerate, check: (it, s, r) => plPrintFactCheck(it, s, r, true),
-    renderBody: plPrintFactBody },
+  { id:"maths", title:"Adding and taking away", topic:"Maths", trail:"berry", icon:"addsub",
+    instruction:"Add or take away. Write the answer in the box.",
+    generate: plPrintMathsGenerate, check: plPrintMathsCheck,
+    renderBody: plPrintMathsBody },
   { id:"story", title:"Story problems", topic:"Maths", trail:"berry", icon:"riddles",
     instruction:"Read each story. Write the answer on the line.",
     generate: plPrintStoryGenerate, check: plPrintStoryCheck,
@@ -9919,18 +9939,18 @@ function plPrintRender(set){
 
 /* ---- the screen ---- */
 const PL_PRINT_OPTIONS = {
-  add: [["max", "Answers", [[10, "Answers up to 10"], [20, "Answers up to 20"]]],
-        ["doubles", "Doubles", [[true, "With doubles"], [false, "No doubles"]]],
-        ["make10", "Make 10", [[true, "With make-10 pairs"], [false, "No make-10 pairs"]]]],
-  sub: [["max", "Starting number", [[10, "Starting from up to 10"], [20, "Starting from up to 20"]]],
-        ["zero", "Answers of 0", [[true, "Answers of 0 allowed"], [false, "No answers of 0"]]]],
+  maths: [["addMax", "Adding", [[10, "Adding: answers up to 10"], [20, "Adding: answers up to 20"]]],
+          ["doubles", "Doubles", [[true, "With doubles"], [false, "No doubles"]]],
+          ["make10", "Make 10", [[true, "With make-10 pairs"], [false, "No make-10 pairs"]]],
+          ["subMax", "Taking away", [[10, "Taking away from up to 10"], [20, "Taking away from up to 20"]]],
+          ["zero", "Answers of 0", [[true, "Answers of 0 allowed"], [false, "No answers of 0"]]]],
   story: [["op", "Kind", [["mixed", "Adding and taking away"], ["add", "Adding only"], ["sub", "Taking away only"]]],
           ["max", "Numbers", [[10, "Numbers up to 10"], [20, "Numbers up to 20"]]]],
   names: [["list", "Names", [["easy", "Short names"], ["mixed", "Short and long"], ["hard", "Long names"], ["caught", "Pokémon he has caught"]]]],
   words: [],
 };
 const PL_PRINT_HINTS = {
-  add: "18 sums, easy to hard", sub: "18 take-aways, easy to hard", story: "4 stories with an answer line",
+  maths: "12 adding and 12 taking away, easy to hard", story: "4 stories with an answer line",
   names: "8 names to trace, then write", words: "2 word boxes, 8 sentences, grade 1 sight words",
 };
 function plPrintRenderOptions(){

@@ -606,9 +606,8 @@ A separate, unscored, replayable mini-game reached from the Start screen:
 
 **Sheets**, under Battle on home, opens a page for a grown-up that makes a new set of US Letter worksheets on every visit. There is no gate.
 
-- **Five sheets.**
-  - **Adding:** 18 sums in 3 × 6, with an answer box.
-  - **Taking away:** the same grid.
+- **Four sheets, one page each.**
+  - **Adding and taking away:** 12 adding sums, then 12 taking away, each 3 across and 4 down with an answer box, each half easy to hard.
   - **Story problems:** 4 stories with an answer line and its unit.
   - **Pokémon names:** 8 names traced on the left in the Writing trail's own letter shapes (dotted, a green start dot on each stroke), written on the right on three-line guides.
   - **Missing words:** two boxes of four grade 1 sight words, with four sentences each.
