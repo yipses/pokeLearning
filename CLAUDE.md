@@ -46,7 +46,8 @@ preference, and it has been broken more than once.
 - `data/README.md` — every CSV column, and the editing traps that aren't obvious.
 - `data/*.csv` — the game's content **and** all sixteen lesson ladders: spelling,
   reading, alphabet, sentences, riddles, word pairs, writing, maths pairs, and eight maths tracks. `index.html` holds no copy of any of them;
-  the CSVs are authored from a design spreadsheet.
+  the CSVs are authored from the design sheet, a Claude Sheet with one tab per
+  CSV: https://claude.ai/artifact/NYBi7dZywJ8sLRNSpnwoJX
 
 # One file, one namespace
 

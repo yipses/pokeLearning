@@ -4,17 +4,16 @@ These CSVs are the source of truth for the app's Pokémon data. `index.html`
 fetches them at startup, so editing a CSV changes the app — no code change and
 no build step.
 
-**The ladders come from the design sheet** — spelling, reading, alphabet,
-sentences and all eight maths tracks, including which track unlocks which — and
-so do the Sentences trail's facts and word list (tabs *Sentence Level*,
-*Pokémon Facts*, *Sentence Words*) and the unclear-pictures list (*Unclear
-Pictures*):
+**Every file here has a tab in the design sheet**, a Claude Sheet named after
+the file (`print_sentences`, `writing_levels`, …), holding the same rows:
 
-<https://docs.google.com/spreadsheets/d/1MtlBnXPMFt3x_LpcMmWe7LIeISjoC9wJddhTM8_zbVY/edit>
+<https://claude.ai/artifact/NYBi7dZywJ8sLRNSpnwoJX>
 
-Edit there and export, rather than hand-editing the ladder CSVs, or the two
-copies drift. The other files here (roster, items, pronunciations, phonemes)
-have no upstream and are edited directly. They are plain comma-separated UTF-8 with a header row, designed
+Edit there, then the rows are copied into the CSV and shipped; a CSV edited by
+itself must be copied back to its tab, or the two copies drift. Until December
+2026 the design sheet was a Google Sheet, which some notes below still call by
+its old tab names (*Writing Level*, *Print Stories*, …); it is no longer kept
+up to date. They are plain comma-separated UTF-8 with a header row, designed
 to be opened, sorted and edited in Google Sheets or Excel and exported straight
 back.
 

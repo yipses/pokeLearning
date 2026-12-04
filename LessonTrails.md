@@ -34,7 +34,7 @@ The app has a second, looser bar that this file is not about: a question counts 
 
 Eight tracks — add, subtract, multiply, divide, and a skip-counting pattern track for each. Levels live in `data/math_levels.csv`, prerequisites in `data/math_tracks.csv`, promotion gates in `data/math_promotion.csv`.
 
-**The numbers are not in this file.** How many levels a track has, what ranges each asks for, and which track unlocks which are all authored in [the design sheet](https://docs.google.com/spreadsheets/d/1MtlBnXPMFt3x_LpcMmWe7LIeISjoC9wJddhTM8_zbVY/edit) and exported to those CSVs. This file is the *why*; the sheet is the *what*, and restating it here only gives it somewhere to drift.
+**The numbers are not in this file.** How many levels a track has, what ranges each asks for, and which track unlocks which are all authored in [the design sheet](https://claude.ai/artifact/NYBi7dZywJ8sLRNSpnwoJX) and exported to those CSVs. This file is the *why*; the sheet is the *what*, and restating it here only gives it somewhere to drift.
 
 ### What replaced the two strands
 

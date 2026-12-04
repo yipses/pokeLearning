@@ -381,7 +381,7 @@ The ladder is `data/writing_levels.csv`; the letters' strokes, in order, are `da
 
 **Tracks open on prerequisites rather than in sequence.** Each row of `data/math_tracks.csv` names the track and level that unlocks it; one track opens from the start. **Everything open has a chance to come up**, so the ladder widens as it is climbed instead of marching through one list, and liveness is transitive — a track whose own prerequisite hasn't opened can't open the next.
 
-Which track waits on which is tuning, not spec: it is authored in [the design sheet](https://docs.google.com/spreadsheets/d/1MtlBnXPMFt3x_LpcMmWe7LIeISjoC9wJddhTM8_zbVY/edit) and read from the CSV. This document does not restate it, because a value written in two places drifts and the CSV is the one the app obeys.
+Which track waits on which is tuning, not spec: it is authored in [the design sheet](https://claude.ai/artifact/NYBi7dZywJ8sLRNSpnwoJX) and read from the CSV. This document does not restate it, because a value written in two places drifts and the CSV is the one the app obeys.
 
 | column | means |
 |---|---|
@@ -651,7 +651,7 @@ Settings are written for a parent, in plain words: no "frontier", no file names 
 
 ## 13. Data & Offline Assets
 
-All game data lives in **`data/*.csv`**, fetched and parsed at startup rather than embedded in code, so it can be maintained in a spreadsheet without touching the app. **The ladders are authored in [the design sheet](https://docs.google.com/spreadsheets/d/1MtlBnXPMFt3x_LpcMmWe7LIeISjoC9wJddhTM8_zbVY/edit)** and exported here; `data/README.md` documents every column and the editing traps. Rows may be reordered freely; the app sorts where order matters.
+All game data lives in **`data/*.csv`**, fetched and parsed at startup rather than embedded in code, so it can be maintained in a spreadsheet without touching the app. **The ladders are authored in [the design sheet](https://claude.ai/artifact/NYBi7dZywJ8sLRNSpnwoJX)** and exported here; `data/README.md` documents every column and the editing traps. Rows may be reordered freely; the app sorts where order matters.
 
 | File | Rows | Columns |
 |---|---|---|
