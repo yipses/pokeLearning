@@ -1,324 +1,658 @@
-id,before,after,answer,also_fits
-can1,Pikachu,run fast.,can,will
-can2,Pidgey,fly high.,can,will
-can3,Squirtle,swim well.,can,will
-can4,Diglett,dig a hole.,can,will
-can5,Jigglypuff,sing a song.,can,will
-can6,Abra,go far.,can,will
-can7,Mankey,jump on a box.,can,will
-can8,Psyduck,see a fish.,can,will
-will1,Snorlax,sleep all day.,will,can
-will2,Eevee,play with me.,will,can
-will3,Charmander,help us.,will,can said
-will4,Bulbasaur,eat a berry.,will,can
-will5,Meowth,look for coins.,will,can
-will6,Vulpix,run home.,will,can
-will7,Magikarp,jump up.,will,can
-run1,Ponyta can,fast.,run,jump go play eat see look help swim fly sleep sing dig like
-run2,Rapidash will,in a race.,run,jump go play eat see look help swim fly sleep sing dig like
-run3,Let's,with Growlithe.,run,jump go play eat see look help swim fly sleep sing dig like
-run4,Rattata will,and hide.,run,jump go play eat see look help swim fly sleep sing dig like
-run5,Rattata can,to the tree.,run,jump go play eat see look help swim fly sleep sing dig like
-jump1,Poliwag can,high.,jump,run go play eat see look help swim fly sleep sing dig like
-jump2,Mankey will,over a log.,jump,run go play eat see look help swim fly sleep sing dig like
-jump3,Let's,like Poliwag!,jump,run go play eat see look help swim fly sleep sing dig like
-jump4,Pikachu can,on the bed.,jump,run go play eat see look help swim fly sleep sing dig like
-jump5,Poliwag will,in the pond.,jump,run go play eat see look help swim fly sleep sing dig like
-go1,Let's,"home, Oddish.",go,run jump play eat see look help swim fly sleep sing dig like
-go2,Vulpix will,to the park.,go,run jump play eat see look help swim fly sleep sing dig like
-go3,Can Clefairy,to the moon?,go,run jump play eat see look help swim fly sleep sing dig like
-go4,Lapras will,out to sea.,go,run jump play eat see look help swim fly sleep sing dig like
-go5,Abra can,far away.,go,run jump play eat see look help swim fly sleep sing dig like
-play1,Let's,"a game, Abra.",play,run jump go eat see look help swim fly sleep sing dig like
-play2,Can Jigglypuff,with us?,play,run jump go eat see look help swim fly sleep sing dig like
-play3,Eevee likes to,ball.,play,run jump go eat see look help swim fly sleep sing dig like
-play4,Pikachu will,with Eevee.,play,run jump go eat see look help swim fly sleep sing dig like
-play5,Let's,"tag, Clefairy!",play,run jump go eat see look help swim fly sleep sing dig like
-eat1,Snorlax will,lunch.,eat,run jump go play see look help swim fly sleep sing dig like
-eat2,Bulbasaur can,seeds.,eat,run jump go play see look help swim fly sleep sing dig like
-eat3,Let's,with Snorlax.,eat,run jump go play see look help swim fly sleep sing dig like
-eat4,Psyduck likes to,fish.,eat,run jump go play see look help swim fly sleep sing dig like
-eat5,Can Clefairy,a cake?,eat,run jump go play see look help swim fly sleep sing dig like
-see1,Can Psyduck,the moon?,see,run jump go play eat look help swim fly sleep sing dig like
-see2,Meowth can,in the dark.,see,run jump go play eat look help swim fly sleep sing dig like
-see3,Let's go,Mew!,see,run jump go play eat look help swim fly sleep sing dig like
-see4,I can,Dragonite.,see,run jump go play eat look help swim fly sleep sing dig like
-see5,Can you,Pidgey?,see,run jump go play eat look help swim fly sleep sing dig like
-look1,Come and,at Mew!,look,run jump go play eat see help swim fly sleep sing dig like
-look2,Let's,for Pikachu.,look,run jump go play eat see help swim fly sleep sing dig like
-look3,Ditto will,like you.,look,run jump go play eat see help swim fly sleep sing dig like not
-look4,Venonat likes to,at you.,look,run jump go play eat see help swim fly sleep sing dig like
-look5,Can we,at Onix?,look,run jump go play eat see help swim fly sleep sing dig like
-help1,Chansey will,you.,help,run jump go play eat see look swim fly sleep sing dig like
-help2,Can Machop,me?,help,run jump go play eat see look swim fly sleep sing dig like
-help3,Let's,Slowpoke up!,help,run jump go play eat see look swim fly sleep sing dig like
-help4,Squirtle can,us.,help,run jump go play eat see look swim fly sleep sing dig like
-help5,Kadabra likes to,us.,help,run jump go play eat see look swim fly sleep sing dig like
-swim1,Squirtle can,fast.,swim,run jump go play eat see look help fly sleep sing dig like
-swim2,Magikarp will,away.,swim,run jump go play eat see look help fly sleep sing dig like
-swim3,Let's,with Lapras.,swim,run jump go play eat see look help fly sleep sing dig like
-swim4,Goldeen likes to,a lot.,swim,run jump go play eat see look help fly sleep sing dig like
-swim5,Can Psyduck,well?,swim,run jump go play eat see look help fly sleep sing dig like
-fly1,Pidgey can,high.,fly,run jump go play eat see look help swim sleep sing dig like
-fly2,Charizard will,away.,fly,run jump go play eat see look help swim sleep sing dig like
-fly3,Let's,on Dragonite!,fly,run jump go play eat see look help swim sleep sing dig like
-fly4,Zubat likes to,at night.,fly,run jump go play eat see look help swim sleep sing dig like
-fly5,Can Butterfree,to me?,fly,run jump go play eat see look help swim sleep sing dig like
-sleep1,Snorlax will,all day.,sleep,run jump go play eat see look help swim fly sing dig like
-sleep2,Let's,"now, Drowzee.",sleep,run jump go play eat see look help swim fly sing dig like
-sleep3,Slowpoke likes to,a lot.,sleep,run jump go play eat see look help swim fly sing dig like
-sleep4,Jigglypuff makes us,.,sleep,run jump go play eat see look help swim fly sing dig like
-sleep5,Eevee can,in my bed.,sleep,run jump go play eat see look help swim fly sing dig like
-sing1,Jigglypuff will,a song.,sing,run jump go play eat see look help swim fly sleep dig like
-sing2,Lapras will,us a song.,sing,run jump go play eat see look help swim fly sleep dig like
-sing3,Can Clefairy,a song?,sing,run jump go play eat see look help swim fly sleep dig like
-sing4,Pikachu likes to,for us.,sing,run jump go play eat see look help swim fly sleep dig like
-sing5,Chansey can,to us.,sing,run jump go play eat see look help swim fly sleep dig like
-dig1,Diglett can,a hole.,dig,run jump go play eat see look help swim fly sleep sing like
-dig2,Sandshrew will,in sand.,dig,run jump go play eat see look help swim fly sleep sing like
-dig3,Let's,with Dugtrio!,dig,run jump go play eat see look help swim fly sleep sing like
-dig4,Cubone likes to,holes.,dig,run jump go play eat see look help swim fly sleep sing like
-dig5,Can Onix,deep?,dig,run jump go play eat see look help swim fly sleep sing like
-like1,I,Pikachu.,like,run jump go play eat see look help swim fly sleep sing dig
-like2,"Pikachu, do you",me?,like,run jump go play eat see look help swim fly sleep sing dig
-like3,We,Eevee a lot.,like,run jump go play eat see look help swim fly sleep sing dig
-like4,"Jigglypuff, I",you.,like,run jump go play eat see look help swim fly sleep sing dig
-like5,Do you,Snorlax?,like,run jump go play eat see look help swim fly sleep sing dig
-big1,Onix is very,.,big,little red blue hot happy funny good yellow green sad cold
-big2,Look at that,Gyarados!,big,little red blue hot happy funny good yellow green sad cold
-big3,Snorlax is so,.,big,little red blue hot happy funny good yellow green sad cold
-little1,Caterpie is very,.,little,big red blue hot happy funny good yellow green sad cold
-little2,Weedle is a,bug.,little,big red blue hot happy funny good yellow green sad cold
-little3,Pikachu is,", not big.",little,big red blue hot happy funny good yellow green sad cold
-red1,Charmeleon is,.,red,big little blue hot happy funny good yellow green sad cold up down in out here away
-red2,Krabby has,claws.,red,big little blue hot happy funny good yellow green sad cold one two three the my your
-red3,Look at the,Magikarp!,red,big little blue hot happy funny good yellow green sad cold one two three
-blue1,Squirtle is so,.,blue,big little red hot happy funny good yellow green sad cold
-blue2,Lapras swims in the,sea.,blue,big little red hot happy funny good yellow green sad cold
-blue3,Look at the,Poliwag!,blue,big little red hot happy funny good yellow green sad cold one two three
-hot1,Charmander is so,.,hot,big little red blue happy funny good yellow green sad cold
-hot2,Magmar is very,.,hot,big little red blue happy funny good yellow green sad cold
-hot3,Ponyta's fire is very,.,hot,big little red blue happy funny good yellow green sad cold
-happy1,Pikachu is so,.,happy,big little red blue hot funny good yellow green sad cold
-happy2,Clefairy smiles. It is,.,happy,big little red blue hot funny good yellow green sad cold up down in out here away
-happy3,Eevee is a,pal.,happy,big little red blue hot funny good yellow green sad cold
-funny1,Psyduck makes a,face.,funny,big little red blue hot happy good yellow green sad cold
-funny2,Slowbro tells a,joke.,funny,big little red blue hot happy good yellow green sad cold
-funny3,Slowpoke is a,pal.,funny,big little red blue hot happy good yellow green sad cold
-good1,Chansey is a,nurse.,good,big little red blue hot happy funny yellow green sad cold
-good2,Growlithe is a,pup.,good,big little red blue hot happy funny yellow green sad cold
-good3,Squirtle helps us. It is,.,good,big little red blue hot happy funny yellow green sad cold up down in out here away
-yellow1,Pikachu is very,.,yellow,big little red blue hot happy funny good green sad cold
-yellow2,Psyduck is so,.,yellow,big little red blue hot happy funny good green sad cold
-yellow3,Look at the,Abra!,yellow,big little red blue hot happy funny good green sad cold one two three
-green1,Bulbasaur has a,bulb.,green,big little red blue hot happy funny good yellow sad cold
-green2,Caterpie is a,bug.,green,big little red blue hot happy funny good yellow sad cold
-green3,Look at the,Bulbasaur!,green,big little red blue hot happy funny good yellow sad cold one two three
-sad1,Eevee misses you. It is,.,sad,big little red blue hot happy funny good yellow green cold up down in out here away
-sad2,Pikachu cries. It is so,.,sad,big little red blue hot happy funny good yellow green cold
-sad3,Do not be,", Eevee.",sad,big little red blue hot happy funny good yellow green cold up down in out here away
-cold1,Articuno is very,.,cold,big little red blue hot happy funny good yellow green sad
-cold2,Seel likes the,sea.,cold,big little red blue hot happy funny good yellow green sad
-cold3,Seel swims in,water.,cold,big little red blue hot happy funny good yellow green sad the my your this
-up1,Pidgey flies,high.,up,down in out here away
-up2,Butterfree flew,!,up,down in out here away
-up3,"Abra, look",!,up,down in out here away
-down1,Diglett went,the hole.,down,up in out here away
-down2,Sit,", Growlithe!",down,up in out here away
-down3,Onix looks,at us.,down,up in out here away
-in1,Squirtle hops,the pond.,in,up down out here away
-in2,Come,", Pikachu!",in,up down out here away run jump go play eat see look help swim fly sleep sing dig like
-in3,Psyduck jumps,the lake.,in,up down out here away
-out1,Diglett pops,!,out,up down in here away
-out2,Come,", Eevee!",out,up down in here away run jump go play eat see look help swim fly sleep sing dig like
-out3,Diglett came,of the hole.,out,up down in here away
-here1,Come over,", Eevee!",here,up down in out away
-here2,"Pikachu, sit",.,here,up down in out away
-here3,"Snorlax, come",!,here,up down in out away run jump go play eat see look help swim fly sleep sing dig like
-away1,Zubat flew,.,away,up down in out here
-away2,Magikarp swam,.,away,up down in out here
-away3,Ekans went,.,away,up down in out here
-my1,Squirtle is,friend.,my,your the this one
-my2,Eevee sleeps on,bed.,my,your the this one
-my3,Pikachu sits on,hat.,my,your the this one
-your1,Is Psyduck,pal?,your,my the this
-your2,Meowth took,coin!,your,my the this one
-your3,Can Pikachu ride in,bag?,your,my the this one
-the1,Ash and Pikachu saw,moon.,the,my your this one
-the2,Lapras swims in,sea.,the,my your this one
-the3,Look at,big Onix!,the,my your this one
-this1,Is,Mew's hat?,this,my your the
-this2,Pikachu likes,toy.,this,my your the one
-this3,Is,Pikachu's ball?,this,my your the
-we1,Can,see Mew now?,we,they you
-we2,Can,play with Eevee?,we,they you
-we3,Will,see Eevee?,we,they you
-they1,Will,find Mew?,they,we you
-they2,Can,see Onix?,they,we you
-they3,Do,like Pikachu?,they,we you
-you1,Can,see Psyduck?,you,we they
-you2,Do,like Snorlax?,you,we they
-you3,"Pikachu, I see",!,you,we they one two three
-is1,Snorlax,very big.,is,was are
-is2,Charmander,hot.,is,was are
-is3,Pikachu,yellow.,is,was are
-was1,Pidgey,up high.,was,is are
-was2,Eevee,in my bed.,was,is are
-was3,Eevee,so happy.,was,is are
-are1,Pidgey and Spearow,birds.,are,is was
-are2,Oddish and Gloom,plants.,are,is was
-are3,Ekans and Arbok,long.,are,is was
-has1,Squirtle,a shell.,has,is was
-has2,Eevee,a long tail.,has,is was
-has3,Pikachu,red cheeks.,has,
-has4,Rhyhorn,one horn.,has,
-has5,Vulpix,six tails.,has,
-not1,Snorlax is,fast.,not,
-not2,"Gastly, I can",see you.,not,
-not3,Magikarp can,fly.,not,
-not4,Slowpoke is,quick.,not,
-not5,Onix is,little.,not,
-said1,Ash,hi to Pikachu.,said,
-said2,Meowth,he wants coins.,said,
-said3,Pikachu,"""Pika!""",said,
-said4,Misty,hi to Psyduck.,said,
-said5,Brock,Onix is big.,said,
-one1,Rhyhorn has,horn.,one,two three the my your this
-one2,Goldeen has,horn.,one,two three the my your this
-one3,I see,Pidgey.,one,two three the my your this
-two1,Doduo has,heads.,two,one three the my your
-two2,Pikachu has,red cheeks.,two,one three the my your
-two3,Magnemite has,magnets.,two,one three the my your
-three1,Dodrio has,heads.,three,one two the my your
-three2,Dugtrio has,heads.,three,one two the my your
-three3,"One, two,","! Go, Pikachu!",three,one two
-and1,Pikachu,Eevee play.,and,
-and2,Psyduck,Goldeen swim.,and,
-and3,Squirtle,Psyduck swim.,and,
-and4,Oddish,Gloom like rain.,and,
-can9,The dog,run fast.,can,will
-can10,The bird,fly away.,can,will
-can11,Dad,help me.,can,will said
-can12,The fish,swim.,can,will
-can13,You,play with me.,can,will
-will8,Mom,make lunch.,will,can said
-will9,We,go to school.,will,can
-will10,The cat,sleep on the bed.,will,can
-will11,She,read a book.,will,can
-will12,The baby,eat soon.,will,can
-run6,The dog can,fast.,run,jump go play eat see look help swim fly sleep sing dig like
-run7,Let's,to the park.,run,jump go play eat see look help swim fly sleep sing dig like
-run8,My cat will,after a ball.,run,jump go play eat see look help swim fly sleep sing dig like
-jump6,The frog can,high.,jump,run go play eat see look help swim fly sleep sing dig like
-jump7,Let's,in the pool.,jump,run go play eat see look help swim fly sleep sing dig like
-jump8,Kids like to,rope.,jump,run go play eat see look help swim fly sleep sing dig like
-go6,Let's,to bed.,go,run jump play eat see look help swim fly sleep sing dig like
-go7,We will,to school.,go,run jump play eat see look help swim fly sleep sing dig like
-go8,Can I,outside?,go,run jump play eat see look help swim fly sleep sing dig like
-play6,Let's,a game.,play,run jump go eat see look help swim fly sleep sing dig like
-play7,Can you,with me?,play,run jump go eat see look help swim fly sleep sing dig like
-play8,We like to,ball.,play,run jump go eat see look help swim fly sleep sing dig like
-eat6,Let's,lunch.,eat,run jump go play see look help swim fly sleep sing dig like
-eat7,The cat will,fish.,eat,run jump go play see look help swim fly sleep sing dig like
-eat8,I like to,apples.,eat,run jump go play see look help swim fly sleep sing dig like
-see6,Can you,the moon?,see,run jump go play eat look help swim fly sleep sing dig like
-see7,I can,a bird.,see,run jump go play eat look help swim fly sleep sing dig like
-see8,Let's,a movie.,see,run jump go play eat look help swim fly sleep sing dig like
-look6,Come and,at this!,look,run jump go play eat see help swim fly sleep sing dig like
-look7,Let's,for my hat.,look,run jump go play eat see help swim fly sleep sing dig like
-look8,Can you,at me?,look,run jump go play eat see help swim fly sleep sing dig like
-help6,Can you,me?,help,run jump go play eat see look swim fly sleep sing dig like
-help7,Mom will,us.,help,run jump go play eat see look swim fly sleep sing dig like
-help8,I like to,Dad.,help,run jump go play eat see look swim fly sleep sing dig like
-swim6,Fish can,.,swim,run jump go play eat see look help fly sleep sing dig like
-swim7,Let's,in the lake.,swim,run jump go play eat see look help fly sleep sing dig like
-swim8,Ducks like to,.,swim,run jump go play eat see look help fly sleep sing dig like
-fly6,Birds can,.,fly,run jump go play eat see look help swim sleep sing dig like
-fly7,The kite will,high.,fly,run jump go play eat see look help swim sleep sing dig like
-fly8,Let's,a kite.,fly,run jump go play eat see look help swim sleep sing dig like
-sleep6,The baby will,now.,sleep,run jump go play eat see look help swim fly sing dig like
-sleep7,Cats like to,.,sleep,run jump go play eat see look help swim fly sing dig like
-sleep8,It is night. Time to,.,sleep,run jump go play eat see look help swim fly sing dig like
-sing6,Let's,a song.,sing,run jump go play eat see look help swim fly sleep dig like
-sing7,Birds like to,.,sing,run jump go play eat see look help swim fly sleep dig like
-sing8,Can you,for us?,sing,run jump go play eat see look help swim fly sleep dig like
-dig6,Dogs like to,.,dig,run jump go play eat see look help swim fly sleep sing like
-dig7,Let's,in the sand.,dig,run jump go play eat see look help swim fly sleep sing like
-dig8,We can,a hole.,dig,run jump go play eat see look help swim fly sleep sing like
-like6,I,ice cream.,like,run jump go play eat see look help swim fly sleep sing dig
-like7,Do you,cats?,like,run jump go play eat see look help swim fly sleep sing dig
-like8,We,our teacher.,like,run jump go play eat see look help swim fly sleep sing dig
-big4,The elephant is very,.,big,little red blue hot happy funny good yellow green sad cold
-big5,That is a,truck.,big,little red blue hot happy funny good yellow green sad cold
-little4,The mouse is so,.,little,big red blue hot happy funny good yellow green sad cold
-little5,I have a,sister.,little,big red blue hot happy funny good yellow green sad cold
-red4,A fire truck is,.,red,big little blue hot happy funny good yellow green sad cold up down in out here away
-red5,Stop at the,light.,red,big little blue hot happy funny good yellow green sad cold
-blue4,The sky is so,.,blue,big little red hot happy funny good yellow green sad cold
-blue5,My jeans are,.,blue,big little red hot happy funny good yellow green sad cold up down in out here away
-hot4,The sun is very,.,hot,big little red blue happy funny good yellow green sad cold
-hot5,The soup is so,.,hot,big little red blue happy funny good yellow green sad cold
-happy4,I got a gift! I am so,.,happy,big little red blue hot funny good yellow green sad cold
-happy5,Have a,day!,happy,big little red blue hot funny good yellow green sad cold
-funny4,The clown is very,.,funny,big little red blue hot happy good yellow green sad cold
-funny5,That is a,joke.,funny,big little red blue hot happy good yellow green sad cold
-good4,This cake is so,.,good,big little red blue hot happy funny yellow green sad cold
-good5,You are a,friend.,good,big little red blue hot happy funny yellow green sad cold
-yellow4,A banana is,.,yellow,big little red blue hot happy funny good green sad cold up down in out here away
-yellow5,A lemon is,.,yellow,big little red blue hot happy funny good green sad cold up down in out here away
-green4,The grass is so,.,green,big little red blue hot happy funny good yellow sad cold
-green5,The frog is very,.,green,big little red blue hot happy funny good yellow sad cold
-sad4,The puppy cries. It is,.,sad,big little red blue hot happy funny good yellow green cold up down in out here away
-sad5,Why are you so,?,sad,big little red blue hot happy funny good yellow green cold
-cold4,Ice is very,.,cold,big little red blue hot happy funny good yellow green sad
-cold5,The snow is so,.,cold,big little red blue hot happy funny good yellow green sad
-up4,Look,at the sky.,up,down in out here away
-up5,The balloon went,.,up,down in out here away
-down4,Sit,", please.",down,up in out here away
-down5,The ball rolled,the hill.,down,up in out here away
-in4,Come,", it is cold.",in,up down out here away run jump go play eat see look help swim fly sleep sing dig like
-in5,Put it,the box.,in,up down out here away
-out4,Get,of the car.,out,up down in here away
-out5,Take,the trash.,out,up down in here away
-here4,Come,", please.",here,up down in out away run jump go play eat see look help swim fly sleep sing dig like
-here5,Put the box,.,here,up down in out away
-away4,The bird flew,.,away,up down in out here
-away5,The car drove,.,away,up down in out here
-my4,This is,cat.,my,your the this one
-my5,I give,mom a hug.,my,your the this one
-your4,Is this,hat?,your,my the this one
-your5,Wash,hands.,your,my the this one two three
-the4,Look at,sky.,the,my your this one
-the5,Close,door.,the,my your this one
-this4,I like,book.,this,my your the one
-this5,Can I have,cookie?,this,my your the one
-we4,Can,go now?,we,they you
-we5,Will,come too?,we,they you
-they4,Do,like cats?,they,we you
-they5,Can,see us?,they,we you
-you4,Do,like dogs?,you,we they
-you5,Will,help me?,you,we they
-is4,The sky,blue.,is,was are
-is5,My dog,big.,is,was are
-was4,It,cold last night.,was,is are
-was5,The cake,good.,was,is are
-are4,The cats,asleep.,are,is was
-are5,My shoes,red.,are,is was
-has6,My dog,a ball.,has,is was
-has7,The cat,four legs.,has,
-has8,Dad,a red car.,has,is was
-not6,I am,sleepy.,not,
-not7,Do,touch that!,not,you we they
-not8,The dog is,big.,not,
-said6,Mom,yes.,said,
-said7,Dad,good night.,said,
-said8,My teacher,hello.,said,
-one4,I have,cat.,one,two three the my your this
-one5,There is,cookie left.,one,two three the my your this
-two4,I see,birds.,two,one three the my your
-two5,We have,dogs.,two,one three the my your
-three4,We eat,meals a day.,three,one two
-three5,A triangle has,sides.,three,one two
-and5,Mom,Dad sing.,and,
-and6,Cats,dogs play.,and,
-and7,I like bread,jam.,and,
+id,before,after,answer,also_fits,version
+can1,Pikachu,run fast.,can,will,1
+can2,Pidgey,fly high.,can,will,1
+can3,Squirtle,swim well.,can,will,1
+can4,Diglett,dig a hole.,can,will,1
+can5,Jigglypuff,sing a song.,can,will,1
+can6,Abra,go far.,can,will,1
+can7,Mankey,jump on a box.,can,will,1
+can8,Psyduck,see a fish.,can,will,1
+will1,Snorlax,sleep all day.,will,can,1
+will2,Eevee,play with me.,will,can,1
+will3,Charmander,help us.,will,can said,1
+will4,Bulbasaur,eat a berry.,will,can,1
+will5,Meowth,look for coins.,will,can,1
+will6,Vulpix,run home.,will,can,1
+will7,Magikarp,jump up.,will,can,1
+run1,Ponyta can,fast.,run,jump go play eat see look help swim fly sleep sing dig like,1
+run2,Rapidash will,in a race.,run,jump go play eat see look help swim fly sleep sing dig like,1
+run3,Let's,with Growlithe.,run,jump go play eat see look help swim fly sleep sing dig like,1
+run4,Rattata will,and hide.,run,jump go play eat see look help swim fly sleep sing dig like,1
+run5,Rattata can,to the tree.,run,jump go play eat see look help swim fly sleep sing dig like,1
+jump1,Poliwag can,high.,jump,run go play eat see look help swim fly sleep sing dig like,1
+jump2,Mankey will,over a log.,jump,run go play eat see look help swim fly sleep sing dig like,1
+jump3,Let's,like Poliwag!,jump,run go play eat see look help swim fly sleep sing dig like,1
+jump4,Pikachu can,on the bed.,jump,run go play eat see look help swim fly sleep sing dig like,1
+jump5,Poliwag will,in the pond.,jump,run go play eat see look help swim fly sleep sing dig like,1
+go1,Let's,"home, Oddish.",go,run jump play eat see look help swim fly sleep sing dig like,1
+go2,Vulpix will,to the park.,go,run jump play eat see look help swim fly sleep sing dig like,1
+go3,Can Clefairy,to the moon?,go,run jump play eat see look help swim fly sleep sing dig like,1
+go4,Lapras will,out to sea.,go,run jump play eat see look help swim fly sleep sing dig like,1
+go5,Abra can,far away.,go,run jump play eat see look help swim fly sleep sing dig like,1
+play1,Let's,"a game, Abra.",play,run jump go eat see look help swim fly sleep sing dig like,1
+play2,Can Jigglypuff,with us?,play,run jump go eat see look help swim fly sleep sing dig like,1
+play3,Eevee likes to,ball.,play,run jump go eat see look help swim fly sleep sing dig like,1
+play4,Pikachu will,with Eevee.,play,run jump go eat see look help swim fly sleep sing dig like,1
+play5,Let's,"tag, Clefairy!",play,run jump go eat see look help swim fly sleep sing dig like,1
+eat1,Snorlax will,lunch.,eat,run jump go play see look help swim fly sleep sing dig like,1
+eat2,Bulbasaur can,seeds.,eat,run jump go play see look help swim fly sleep sing dig like,1
+eat3,Let's,with Snorlax.,eat,run jump go play see look help swim fly sleep sing dig like,1
+eat4,Psyduck likes to,fish.,eat,run jump go play see look help swim fly sleep sing dig like,1
+eat5,Can Clefairy,a cake?,eat,run jump go play see look help swim fly sleep sing dig like,1
+see1,Can Psyduck,the moon?,see,run jump go play eat look help swim fly sleep sing dig like,1
+see2,Meowth can,in the dark.,see,run jump go play eat look help swim fly sleep sing dig like,1
+see3,Let's go,Mew!,see,run jump go play eat look help swim fly sleep sing dig like,1
+see4,I can,Dragonite.,see,run jump go play eat look help swim fly sleep sing dig like,1
+see5,Can you,Pidgey?,see,run jump go play eat look help swim fly sleep sing dig like,1
+look1,Come and,at Mew!,look,run jump go play eat see help swim fly sleep sing dig like,1
+look2,Let's,for Pikachu.,look,run jump go play eat see help swim fly sleep sing dig like,1
+look3,Ditto will,like you.,look,run jump go play eat see help swim fly sleep sing dig like not,1
+look4,Venonat likes to,at you.,look,run jump go play eat see help swim fly sleep sing dig like,1
+look5,Can we,at Onix?,look,run jump go play eat see help swim fly sleep sing dig like,1
+help1,Chansey will,you.,help,run jump go play eat see look swim fly sleep sing dig like,1
+help2,Can Machop,me?,help,run jump go play eat see look swim fly sleep sing dig like,1
+help3,Let's,Slowpoke up!,help,run jump go play eat see look swim fly sleep sing dig like,1
+help4,Squirtle can,us.,help,run jump go play eat see look swim fly sleep sing dig like,1
+help5,Kadabra likes to,us.,help,run jump go play eat see look swim fly sleep sing dig like,1
+swim1,Squirtle can,fast.,swim,run jump go play eat see look help fly sleep sing dig like,1
+swim2,Magikarp will,away.,swim,run jump go play eat see look help fly sleep sing dig like,1
+swim3,Let's,with Lapras.,swim,run jump go play eat see look help fly sleep sing dig like,1
+swim4,Goldeen likes to,a lot.,swim,run jump go play eat see look help fly sleep sing dig like,1
+swim5,Can Psyduck,well?,swim,run jump go play eat see look help fly sleep sing dig like,1
+fly1,Pidgey can,high.,fly,run jump go play eat see look help swim sleep sing dig like,1
+fly2,Charizard will,away.,fly,run jump go play eat see look help swim sleep sing dig like,1
+fly3,Let's,on Dragonite!,fly,run jump go play eat see look help swim sleep sing dig like,1
+fly4,Zubat likes to,at night.,fly,run jump go play eat see look help swim sleep sing dig like,1
+fly5,Can Butterfree,to me?,fly,run jump go play eat see look help swim sleep sing dig like,1
+sleep1,Snorlax will,all day.,sleep,run jump go play eat see look help swim fly sing dig like,1
+sleep2,Let's,"now, Drowzee.",sleep,run jump go play eat see look help swim fly sing dig like,1
+sleep3,Slowpoke likes to,a lot.,sleep,run jump go play eat see look help swim fly sing dig like,1
+sleep4,Jigglypuff makes us,.,sleep,run jump go play eat see look help swim fly sing dig like,1
+sleep5,Eevee can,in my bed.,sleep,run jump go play eat see look help swim fly sing dig like,1
+sing1,Jigglypuff will,a song.,sing,run jump go play eat see look help swim fly sleep dig like,1
+sing2,Lapras will,us a song.,sing,run jump go play eat see look help swim fly sleep dig like,1
+sing3,Can Clefairy,a song?,sing,run jump go play eat see look help swim fly sleep dig like,1
+sing4,Pikachu likes to,for us.,sing,run jump go play eat see look help swim fly sleep dig like,1
+sing5,Chansey can,to us.,sing,run jump go play eat see look help swim fly sleep dig like,1
+dig1,Diglett can,a hole.,dig,run jump go play eat see look help swim fly sleep sing like,1
+dig2,Sandshrew will,in sand.,dig,run jump go play eat see look help swim fly sleep sing like,1
+dig3,Let's,with Dugtrio!,dig,run jump go play eat see look help swim fly sleep sing like,1
+dig4,Cubone likes to,holes.,dig,run jump go play eat see look help swim fly sleep sing like,1
+dig5,Can Onix,deep?,dig,run jump go play eat see look help swim fly sleep sing like,1
+like1,I,Pikachu.,like,run jump go play eat see look help swim fly sleep sing dig,1
+like2,"Pikachu, do you",me?,like,run jump go play eat see look help swim fly sleep sing dig,1
+like3,We,Eevee a lot.,like,run jump go play eat see look help swim fly sleep sing dig,1
+like4,"Jigglypuff, I",you.,like,run jump go play eat see look help swim fly sleep sing dig,1
+like5,Do you,Snorlax?,like,run jump go play eat see look help swim fly sleep sing dig,1
+big1,Onix is very,.,big,little red blue hot happy funny good yellow green sad cold,1
+big2,Look at that,Gyarados!,big,little red blue hot happy funny good yellow green sad cold,1
+big3,Snorlax is so,.,big,little red blue hot happy funny good yellow green sad cold,1
+little1,Caterpie is very,.,little,big red blue hot happy funny good yellow green sad cold,1
+little2,Weedle is a,bug.,little,big red blue hot happy funny good yellow green sad cold,1
+little3,Pikachu is,", not big.",little,big red blue hot happy funny good yellow green sad cold,1
+red1,Charmeleon is,.,red,big little blue hot happy funny good yellow green sad cold up down in out here away,1
+red2,Krabby has,claws.,red,big little blue hot happy funny good yellow green sad cold one two three the my your,1
+red3,Look at the,Magikarp!,red,big little blue hot happy funny good yellow green sad cold one two three,1
+blue1,Squirtle is so,.,blue,big little red hot happy funny good yellow green sad cold,1
+blue2,Lapras swims in the,sea.,blue,big little red hot happy funny good yellow green sad cold,1
+blue3,Look at the,Poliwag!,blue,big little red hot happy funny good yellow green sad cold one two three,1
+hot1,Charmander is so,.,hot,big little red blue happy funny good yellow green sad cold,1
+hot2,Magmar is very,.,hot,big little red blue happy funny good yellow green sad cold,1
+hot3,Ponyta's fire is very,.,hot,big little red blue happy funny good yellow green sad cold,1
+happy1,Pikachu is so,.,happy,big little red blue hot funny good yellow green sad cold,1
+happy2,Clefairy smiles. It is,.,happy,big little red blue hot funny good yellow green sad cold up down in out here away,1
+happy3,Eevee is a,pal.,happy,big little red blue hot funny good yellow green sad cold,1
+funny1,Psyduck makes a,face.,funny,big little red blue hot happy good yellow green sad cold,1
+funny2,Slowbro tells a,joke.,funny,big little red blue hot happy good yellow green sad cold,1
+funny3,Slowpoke is a,pal.,funny,big little red blue hot happy good yellow green sad cold,1
+good1,Chansey is a,nurse.,good,big little red blue hot happy funny yellow green sad cold,1
+good2,Growlithe is a,pup.,good,big little red blue hot happy funny yellow green sad cold,1
+good3,Squirtle helps us. It is,.,good,big little red blue hot happy funny yellow green sad cold up down in out here away,1
+yellow1,Pikachu is very,.,yellow,big little red blue hot happy funny good green sad cold,1
+yellow2,Psyduck is so,.,yellow,big little red blue hot happy funny good green sad cold,1
+yellow3,Look at the,Abra!,yellow,big little red blue hot happy funny good green sad cold one two three,1
+green1,Bulbasaur has a,bulb.,green,big little red blue hot happy funny good yellow sad cold,1
+green2,Caterpie is a,bug.,green,big little red blue hot happy funny good yellow sad cold,1
+green3,Look at the,Bulbasaur!,green,big little red blue hot happy funny good yellow sad cold one two three,1
+sad1,Eevee misses you. It is,.,sad,big little red blue hot happy funny good yellow green cold up down in out here away,1
+sad2,Pikachu cries. It is so,.,sad,big little red blue hot happy funny good yellow green cold,1
+sad3,Do not be,", Eevee.",sad,big little red blue hot happy funny good yellow green cold up down in out here away,1
+cold1,Articuno is very,.,cold,big little red blue hot happy funny good yellow green sad,1
+cold2,Seel likes the,sea.,cold,big little red blue hot happy funny good yellow green sad,1
+cold3,Seel swims in,water.,cold,big little red blue hot happy funny good yellow green sad the my your this,1
+up1,Pidgey flies,high.,up,down in out here away,1
+up2,Butterfree flew,!,up,down in out here away,1
+up3,"Abra, look",!,up,down in out here away,1
+down1,Diglett went,the hole.,down,up in out here away,1
+down2,Sit,", Growlithe!",down,up in out here away,1
+down3,Onix looks,at us.,down,up in out here away,1
+in1,Squirtle hops,the pond.,in,up down out here away,1
+in2,Come,", Pikachu!",in,up down out here away run jump go play eat see look help swim fly sleep sing dig like,1
+in3,Psyduck jumps,the lake.,in,up down out here away,1
+out1,Diglett pops,!,out,up down in here away,1
+out2,Come,", Eevee!",out,up down in here away run jump go play eat see look help swim fly sleep sing dig like,1
+out3,Diglett came,of the hole.,out,up down in here away,1
+here1,Come over,", Eevee!",here,up down in out away,1
+here2,"Pikachu, sit",.,here,up down in out away,1
+here3,"Snorlax, come",!,here,up down in out away run jump go play eat see look help swim fly sleep sing dig like,1
+away1,Zubat flew,.,away,up down in out here,1
+away2,Magikarp swam,.,away,up down in out here,1
+away3,Ekans went,.,away,up down in out here,1
+my1,Squirtle is,friend.,my,your the this one,1
+my2,Eevee sleeps on,bed.,my,your the this one,1
+my3,Pikachu sits on,hat.,my,your the this one,1
+your1,Is Psyduck,pal?,your,my the this,1
+your2,Meowth took,coin!,your,my the this one,1
+your3,Can Pikachu ride in,bag?,your,my the this one,1
+the1,Ash and Pikachu saw,moon.,the,my your this one,1
+the2,Lapras swims in,sea.,the,my your this one,1
+the3,Look at,big Onix!,the,my your this one,1
+this1,Is,Mew's hat?,this,my your the,1
+this2,Pikachu likes,toy.,this,my your the one,1
+this3,Is,Pikachu's ball?,this,my your the,1
+we1,Can,see Mew now?,we,they you,1
+we2,Can,play with Eevee?,we,they you,1
+we3,Will,see Eevee?,we,they you,1
+they1,Will,find Mew?,they,we you,1
+they2,Can,see Onix?,they,we you,1
+they3,Do,like Pikachu?,they,we you,1
+you1,Can,see Psyduck?,you,we they,1
+you2,Do,like Snorlax?,you,we they,1
+you3,"Pikachu, I see",!,you,we they one two three,1
+is1,Snorlax,very big.,is,was are,1
+is2,Charmander,hot.,is,was are,1
+is3,Pikachu,yellow.,is,was are,1
+was1,Pidgey,up high.,was,is are,1
+was2,Eevee,in my bed.,was,is are,1
+was3,Eevee,so happy.,was,is are,1
+are1,Pidgey and Spearow,birds.,are,is was,1
+are2,Oddish and Gloom,plants.,are,is was,1
+are3,Ekans and Arbok,long.,are,is was,1
+has1,Squirtle,a shell.,has,is was,1
+has2,Eevee,a long tail.,has,is was,1
+has3,Pikachu,red cheeks.,has,,1
+has4,Rhyhorn,one horn.,has,,1
+has5,Vulpix,six tails.,has,,1
+not1,Snorlax is,fast.,not,,1
+not2,"Gastly, I can",see you.,not,,1
+not3,Magikarp can,fly.,not,,1
+not4,Slowpoke is,quick.,not,,1
+not5,Onix is,little.,not,,1
+said1,Ash,hi to Pikachu.,said,,1
+said2,Meowth,he wants coins.,said,,1
+said3,Pikachu,"""Pika!""",said,,1
+said4,Misty,hi to Psyduck.,said,,1
+said5,Brock,Onix is big.,said,,1
+one1,Rhyhorn has,horn.,one,two three the my your this,1
+one2,Goldeen has,horn.,one,two three the my your this,1
+one3,I see,Pidgey.,one,two three the my your this,1
+two1,Doduo has,heads.,two,one three the my your,1
+two2,Pikachu has,red cheeks.,two,one three the my your,1
+two3,Magnemite has,magnets.,two,one three the my your,1
+three1,Dodrio has,heads.,three,one two the my your,1
+three2,Dugtrio has,heads.,three,one two the my your,1
+three3,"One, two,","! Go, Pikachu!",three,one two,1
+and1,Pikachu,Eevee play.,and,,1
+and2,Psyduck,Goldeen swim.,and,,1
+and3,Squirtle,Psyduck swim.,and,,1
+and4,Oddish,Gloom like rain.,and,,1
+can9,The dog,run fast.,can,will,1
+can10,The bird,fly away.,can,will,1
+can11,Dad,help me.,can,will said,1
+can12,The fish,swim.,can,will,1
+can13,You,play with me.,can,will,1
+will8,Mom,make lunch.,will,can said,1
+will9,We,go to school.,will,can,1
+will10,The cat,sleep on the bed.,will,can,1
+will11,She,read a book.,will,can,1
+will12,The baby,eat soon.,will,can,1
+run6,The dog can,fast.,run,jump go play eat see look help swim fly sleep sing dig like,1
+run7,Let's,to the park.,run,jump go play eat see look help swim fly sleep sing dig like,1
+run8,My cat will,after a ball.,run,jump go play eat see look help swim fly sleep sing dig like,1
+jump6,The frog can,high.,jump,run go play eat see look help swim fly sleep sing dig like,1
+jump7,Let's,in the pool.,jump,run go play eat see look help swim fly sleep sing dig like,1
+jump8,Kids like to,rope.,jump,run go play eat see look help swim fly sleep sing dig like,1
+go6,Let's,to bed.,go,run jump play eat see look help swim fly sleep sing dig like,1
+go7,We will,to school.,go,run jump play eat see look help swim fly sleep sing dig like,1
+go8,Can I,outside?,go,run jump play eat see look help swim fly sleep sing dig like,1
+play6,Let's,a game.,play,run jump go eat see look help swim fly sleep sing dig like,1
+play7,Can you,with me?,play,run jump go eat see look help swim fly sleep sing dig like,1
+play8,We like to,ball.,play,run jump go eat see look help swim fly sleep sing dig like,1
+eat6,Let's,lunch.,eat,run jump go play see look help swim fly sleep sing dig like,1
+eat7,The cat will,fish.,eat,run jump go play see look help swim fly sleep sing dig like,1
+eat8,I like to,apples.,eat,run jump go play see look help swim fly sleep sing dig like,1
+see6,Can you,the moon?,see,run jump go play eat look help swim fly sleep sing dig like,1
+see7,I can,a bird.,see,run jump go play eat look help swim fly sleep sing dig like,1
+see8,Let's,a movie.,see,run jump go play eat look help swim fly sleep sing dig like,1
+look6,Come and,at this!,look,run jump go play eat see help swim fly sleep sing dig like,1
+look7,Let's,for my hat.,look,run jump go play eat see help swim fly sleep sing dig like,1
+look8,Can you,at me?,look,run jump go play eat see help swim fly sleep sing dig like,1
+help6,Can you,me?,help,run jump go play eat see look swim fly sleep sing dig like,1
+help7,Mom will,us.,help,run jump go play eat see look swim fly sleep sing dig like,1
+help8,I like to,Dad.,help,run jump go play eat see look swim fly sleep sing dig like,1
+swim6,Fish can,.,swim,run jump go play eat see look help fly sleep sing dig like,1
+swim7,Let's,in the lake.,swim,run jump go play eat see look help fly sleep sing dig like,1
+swim8,Ducks like to,.,swim,run jump go play eat see look help fly sleep sing dig like,1
+fly6,Birds can,.,fly,run jump go play eat see look help swim sleep sing dig like,1
+fly7,The kite will,high.,fly,run jump go play eat see look help swim sleep sing dig like,1
+fly8,Let's,a kite.,fly,run jump go play eat see look help swim sleep sing dig like,1
+sleep6,The baby will,now.,sleep,run jump go play eat see look help swim fly sing dig like,1
+sleep7,Cats like to,.,sleep,run jump go play eat see look help swim fly sing dig like,1
+sleep8,It is night. Time to,.,sleep,run jump go play eat see look help swim fly sing dig like,1
+sing6,Let's,a song.,sing,run jump go play eat see look help swim fly sleep dig like,1
+sing7,Birds like to,.,sing,run jump go play eat see look help swim fly sleep dig like,1
+sing8,Can you,for us?,sing,run jump go play eat see look help swim fly sleep dig like,1
+dig6,Dogs like to,.,dig,run jump go play eat see look help swim fly sleep sing like,1
+dig7,Let's,in the sand.,dig,run jump go play eat see look help swim fly sleep sing like,1
+dig8,We can,a hole.,dig,run jump go play eat see look help swim fly sleep sing like,1
+like6,I,ice cream.,like,run jump go play eat see look help swim fly sleep sing dig,1
+like7,Do you,cats?,like,run jump go play eat see look help swim fly sleep sing dig,1
+like8,We,our teacher.,like,run jump go play eat see look help swim fly sleep sing dig,1
+big4,The elephant is very,.,big,little red blue hot happy funny good yellow green sad cold,1
+big5,That is a,truck.,big,little red blue hot happy funny good yellow green sad cold,1
+little4,The mouse is so,.,little,big red blue hot happy funny good yellow green sad cold,1
+little5,I have a,sister.,little,big red blue hot happy funny good yellow green sad cold,1
+red4,A fire truck is,.,red,big little blue hot happy funny good yellow green sad cold up down in out here away,1
+red5,Stop at the,light.,red,big little blue hot happy funny good yellow green sad cold,1
+blue4,The sky is so,.,blue,big little red hot happy funny good yellow green sad cold,1
+blue5,My jeans are,.,blue,big little red hot happy funny good yellow green sad cold up down in out here away,1
+hot4,The sun is very,.,hot,big little red blue happy funny good yellow green sad cold,1
+hot5,The soup is so,.,hot,big little red blue happy funny good yellow green sad cold,1
+happy4,I got a gift! I am so,.,happy,big little red blue hot funny good yellow green sad cold,1
+happy5,Have a,day!,happy,big little red blue hot funny good yellow green sad cold,1
+funny4,The clown is very,.,funny,big little red blue hot happy good yellow green sad cold,1
+funny5,That is a,joke.,funny,big little red blue hot happy good yellow green sad cold,1
+good4,This cake is so,.,good,big little red blue hot happy funny yellow green sad cold,1
+good5,You are a,friend.,good,big little red blue hot happy funny yellow green sad cold,1
+yellow4,A banana is,.,yellow,big little red blue hot happy funny good green sad cold up down in out here away,1
+yellow5,A lemon is,.,yellow,big little red blue hot happy funny good green sad cold up down in out here away,1
+green4,The grass is so,.,green,big little red blue hot happy funny good yellow sad cold,1
+green5,The frog is very,.,green,big little red blue hot happy funny good yellow sad cold,1
+sad4,The puppy cries. It is,.,sad,big little red blue hot happy funny good yellow green cold up down in out here away,1
+sad5,Why are you so,?,sad,big little red blue hot happy funny good yellow green cold,1
+cold4,Ice is very,.,cold,big little red blue hot happy funny good yellow green sad,1
+cold5,The snow is so,.,cold,big little red blue hot happy funny good yellow green sad,1
+up4,Look,at the sky.,up,down in out here away,1
+up5,The balloon went,.,up,down in out here away,1
+down4,Sit,", please.",down,up in out here away,1
+down5,The ball rolled,the hill.,down,up in out here away,1
+in4,Come,", it is cold.",in,up down out here away run jump go play eat see look help swim fly sleep sing dig like,1
+in5,Put it,the box.,in,up down out here away,1
+out4,Get,of the car.,out,up down in here away,1
+out5,Take,the trash.,out,up down in here away,1
+here4,Come,", please.",here,up down in out away run jump go play eat see look help swim fly sleep sing dig like,1
+here5,Put the box,.,here,up down in out away,1
+away4,The bird flew,.,away,up down in out here,1
+away5,The car drove,.,away,up down in out here,1
+my4,This is,cat.,my,your the this one,1
+my5,I give,mom a hug.,my,your the this one,1
+your4,Is this,hat?,your,my the this one,1
+your5,Wash,hands.,your,my the this one two three,1
+the4,Look at,sky.,the,my your this one,1
+the5,Close,door.,the,my your this one,1
+this4,I like,book.,this,my your the one,1
+this5,Can I have,cookie?,this,my your the one,1
+we4,Can,go now?,we,they you,1
+we5,Will,come too?,we,they you,1
+they4,Do,like cats?,they,we you,1
+they5,Can,see us?,they,we you,1
+you4,Do,like dogs?,you,we they,1
+you5,Will,help me?,you,we they,1
+is4,The sky,blue.,is,was are,1
+is5,My dog,big.,is,was are,1
+was4,It,cold last night.,was,is are,1
+was5,The cake,good.,was,is are,1
+are4,The cats,asleep.,are,is was,1
+are5,My shoes,red.,are,is was,1
+has6,My dog,a ball.,has,is was,1
+has7,The cat,four legs.,has,,1
+has8,Dad,a red car.,has,is was,1
+not6,I am,sleepy.,not,,1
+not7,Do,touch that!,not,you we they,1
+not8,The dog is,big.,not,,1
+said6,Mom,yes.,said,,1
+said7,Dad,good night.,said,,1
+said8,My teacher,hello.,said,,1
+one4,I have,cat.,one,two three the my your this,1
+one5,There is,cookie left.,one,two three the my your this,1
+two4,I see,birds.,two,one three the my your,1
+two5,We have,dogs.,two,one three the my your,1
+three4,We eat,meals a day.,three,one two,1
+three5,A triangle has,sides.,three,one two,1
+and5,Mom,Dad sing.,and,,1
+and6,Cats,dogs play.,and,,1
+and7,I like bread,jam.,and,,1
+v2joke1,Gengar makes a,about Onix.,joke,friend water rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball,2
+v2joke2,Psyduck tells a,to Pikachu.,joke,friend water rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball,2
+v2joke3,That,made Jynx laugh.,joke,friend water rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball it him her us them me every more both many all some any his their our its each never always almost still again together slowly soon outside too ride win catch throw push pull walk climb laugh,2
+v2friend1,Eevee is my best,.,friend,joke water rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball catch find win ride,2
+v2friend2,Pikachu made a new,today.,friend,joke water rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball catch find,2
+v2water1,Squirtle shoots,at the fire.,water,joke friend rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball it him her us them me every more both many all some any his their our its each never always almost still again together slowly soon outside too down fast,2
+v2water2,Lapras swims in deep,.,water,joke friend rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball it him her us them me every more both many all some any his their our its each never always almost still again together slowly soon outside too,2
+v2rock1,Geodude looks like a,.,rock,joke friend water song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball,2
+v2song1,Jigglypuff sings a sleepy,.,song,joke friend water rock tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball,2
+v2tail1,Charmander has fire on its,.,tail,joke friend water rock song nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball,2
+v2tail2,"Rattata has a long, curly",.,tail,joke friend water rock song nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball it him her us them me every more both many all some any his their our its each never always almost still again together slowly soon outside too,2
+v2nap1,Snorlax takes a very long,.,nap,joke friend water rock song tail fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball walk ride wait climb read,2
+v2nap2,Abra needs a,every day.,nap,joke friend water rock song tail fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball walk ride wash laugh win climb push,2
+v2fire1,Charizard breathes hot,.,fire,joke friend water rock song tail nap egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball it him her us them me every more both many all some any his their our its each never always almost still again together slowly soon outside too,2
+v2egg1,Chansey carries an,.,egg,joke friend water rock song tail nap fire moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball,2
+v2moon1,Clefairy dances under the,.,moon,joke friend water rock song tail nap fire egg bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball,2
+v2bed1,Snorlax broke the,!,bed,joke friend water rock song tail nap fire egg moon wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball,2
+v2wings1,Butterfree has big white,.,wings,joke friend water rock song tail nap fire egg moon bed shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball it him her us them me every more both many all some any his their our its each never always almost still again together slowly soon outside too,2
+v2wings2,Zubat flaps its,.,wings,joke friend water rock song tail nap fire egg moon bed shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball,2
+v2shell1,Squirtle hides in its,.,shell,joke friend water rock song tail nap fire egg moon bed wings bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball,2
+v2shell2,Shellder shuts its hard,.,shell,joke friend water rock song tail nap fire egg moon bed wings bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball,2
+v2bone1,Cubone holds a long,.,bone,joke friend water rock song tail nap fire egg moon bed wings shell coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball,2
+v2coin1,Meowth has a,on its head.,coin,joke friend water rock song tail nap fire egg moon bed wings shell bone claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball,2
+v2claws1,Sandslash digs with its,.,claws,joke friend water rock song tail nap fire egg moon bed wings shell bone coin leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball,2
+v2leaves1,Oddish has green,on top.,leaves,joke friend water rock song tail nap fire egg moon bed wings shell bone coin claws spoon seeds flower book rain home shoes door lunch hand name bus car game ball it him her us them me every more both many all some any his their our its each never always almost still again together slowly soon outside too,2
+v2spoon1,Kadabra can bend a,.,spoon,joke friend water rock song tail nap fire egg moon bed wings shell bone coin claws leaves seeds flower book rain home shoes door lunch hand name bus car game ball,2
+v2seeds1,Bulbasaur can shoot,.,seeds,joke friend water rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon flower book rain home shoes door lunch hand name bus car game ball it him her us them me every more both many all some any his their our its each never always almost still again together slowly soon outside too fast faster,2
+v2flower1,Vileplume has a big red,.,flower,joke friend water rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds book rain home shoes door lunch hand name bus car game ball it him her us them me every more both many all some any his their our its each never always almost still again together slowly soon outside too,2
+v2make1,Weedle can,sticky string.,make,find give ride hide climb catch share throw think draw tell laugh bring open wash push pull wait walk build hold carry teach win read write take clean warm wet hand nap name water,2
+v2make2,Ditto can,a silly face.,make,find give ride hide climb catch share throw think draw tell laugh bring open wash push pull wait walk build hold carry teach win read write take clean warm wet hand nap name water,2
+v2find1,Mew hid. Can you,it?,find,make give ride hide climb catch share throw think draw tell laugh bring open wash push pull wait walk build hold carry teach win read write take clean warm wet hand nap name water,2
+v2find2,Meowth likes to,lost coins.,find,make give ride hide climb catch share throw think draw tell laugh bring open wash push pull wait walk build hold carry teach win read write take clean warm wet hand nap name water,2
+v2give1,Chansey will,you an egg.,give,make find ride hide climb catch share throw think draw tell laugh bring open wash push pull wait walk build hold carry teach win read write take clean warm wet hand nap name water,2
+v2ride1,Let's,Rapidash to the hill.,ride,make find give hide climb catch share throw think draw tell laugh bring open wash push pull wait walk build hold carry teach win read write take clean warm wet hand nap name water,2
+v2hide1,Abra will,behind a tree.,hide,make find give ride climb catch share throw think draw tell laugh bring open wash push pull wait walk build hold carry teach win read write take clean warm wet hand nap name water,2
+v2climb1,Mankey can,a tall tree.,climb,make find give ride hide catch share throw think draw tell laugh bring open wash push pull wait walk build hold carry teach win read write take clean warm wet hand nap name water saw,2
+v2catch1,I will,Pidgey with a ball.,catch,make find give ride hide climb share throw think draw tell laugh bring open wash push pull wait walk build hold carry teach win read write take clean warm wet hand nap name water,2
+v2share1,Will Snorlax,his snack?,share,make find give ride hide climb catch throw think draw tell laugh bring open wash push pull wait walk build hold carry teach win read write take clean warm wet hand nap name water,2
+v2throw1,Geodude can,a rock.,throw,make find give ride hide climb catch share think draw tell laugh bring open wash push pull wait walk build hold carry teach win read write take clean warm wet hand nap name water,2
+v2think1,Slowpoke needs time to,.,think,make find give ride hide climb catch share throw draw tell laugh bring open wash push pull wait walk build hold carry teach win read write take clean warm wet hand nap name water,2
+v2draw1,I can,a picture of Vulpix.,draw,make find give ride hide climb catch share throw think tell laugh bring open wash push pull wait walk build hold carry teach win read write take clean warm wet hand nap name water,2
+v2tell1,Gengar will,a spooky joke.,tell,make find give ride hide climb catch share throw think draw laugh bring open wash push pull wait walk build hold carry teach win read write take clean warm wet hand nap name water,2
+v2laugh1,Haunter's jokes make me,.,laugh,make find give ride hide climb catch share throw think draw tell bring open wash push pull wait walk build hold carry teach win read write take slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster hand nap name water joke,2
+v2bring1,Growlithe can,you a stick.,bring,make find give ride hide climb catch share throw think draw tell laugh open wash push pull wait walk build hold carry teach win read write take clean warm wet hand nap name water,2
+v2open1,Shellder will not,its shell.,open,make find give ride hide climb catch share throw think draw tell laugh bring wash push pull wait walk build hold carry teach win read write take clean warm wet hand nap name water,2
+v2wash1,Squirtle can,the car.,wash,make find give ride hide climb catch share throw think draw tell laugh bring open push pull wait walk build hold carry teach win read write take clean warm wet hand nap name water,2
+v2push1,Machop can,a heavy box.,push,make find give ride hide climb catch share throw think draw tell laugh bring open wash pull wait walk build hold carry teach win read write take clean warm wet hand nap name water,2
+v2pull1,Tauros can,a big cart.,pull,make find give ride hide climb catch share throw think draw tell laugh bring open wash push wait walk build hold carry teach win read write take clean warm wet hand nap name water,2
+v2wait1,Pikachu will,for Ash.,wait,make find give ride hide climb catch share throw think draw tell laugh bring open wash push pull walk build hold carry teach win read write take clean warm wet hand nap name water,2
+v2walk1,Oddish likes to,at night.,walk,make find give ride hide climb catch share throw think draw tell laugh bring open wash push pull wait build hold carry teach win read write take clean warm wet hand nap name water,2
+v2build1,Machamp will,a tall wall.,build,make find give ride hide climb catch share throw think draw tell laugh bring open wash push pull wait walk hold carry teach win read write take clean warm wet hand nap name water,2
+v2hold1,Alakazam can,two spoons.,hold,make find give ride hide climb catch share throw think draw tell laugh bring open wash push pull wait walk build carry teach win read write take clean warm wet hand nap name water,2
+v2carry1,Machoke can,ten bags.,carry,make find give ride hide climb catch share throw think draw tell laugh bring open wash push pull wait walk build hold teach win read write take clean warm wet hand nap name water,2
+v2teach1,Ash will,Pikachu a trick.,teach,make find give ride hide climb catch share throw think draw tell laugh bring open wash push pull wait walk build hold carry win read write take clean warm wet hand nap name water,2
+v2win1,Rapidash wants to,the race.,win,make find give ride hide climb catch share throw think draw tell laugh bring open wash push pull wait walk build hold carry teach read write take clean warm wet hand nap name water,2
+v2tells1,Haunter,Misty a funny joke.,tells,makes laughed heard made found gave took went came saw ran ate lost told won fell hid got left flew swam slept jumped wants needs knows leaves claws read,2
+v2makes1,Gengar,up a new joke.,makes,tells laughed heard made found gave took went came saw ran ate lost told won fell hid got left flew swam slept jumped wants needs knows leaves claws read,2
+v2laughed1,Clefairy,at the joke.,laughed,tells makes heard made found gave took went came saw ran ate lost told won fell hid got left flew swam slept jumped wants needs knows leaves claws read,2
+v2heard1,Koffing,a joke and smiled.,heard,tells makes laughed made found gave took went came saw ran ate lost told won fell hid got left flew swam slept jumped wants needs knows leaves claws read,2
+v2made1,Chansey,soup for Eevee.,made,tells makes laughed heard found gave took went came saw ran ate lost told won fell hid got left flew swam slept jumped wants needs knows leaves claws read,2
+v2found1,Meowth,a coin in the grass.,found,tells makes laughed heard made gave took went came saw ran ate lost told won fell hid got left flew swam slept jumped wants needs knows leaves claws read,2
+v2found2,Ash,Eevee behind a bush.,found,tells makes laughed heard made gave took went came saw ran ate lost told won fell hid got left flew swam slept jumped wants needs knows leaves claws read,2
+v2gave1,Ash,Pikachu a red apple.,gave,tells makes laughed heard made found took went came saw ran ate lost told won fell hid got left flew swam slept jumped wants needs knows leaves claws read,2
+v2took1,Gengar,my last cookie!,took,tells makes laughed heard made found gave went came saw ran ate lost told won fell hid got left flew swam slept jumped wants needs knows leaves claws read,2
+v2went1,Lapras,across the lake.,went,tells makes laughed heard made found gave took came saw ran ate lost told won fell hid got left flew swam slept jumped wants needs knows leaves claws read,2
+v2went2,Ekans,into a dark hole.,went,tells makes laughed heard made found gave took came saw ran ate lost told won fell hid got left flew swam slept jumped wants needs knows leaves claws read,2
+v2came1,Mew,back to see us.,came,tells makes laughed heard made found gave took went saw ran ate lost told won fell hid got left flew swam slept jumped wants needs knows leaves claws read,2
+v2saw1,Pidgey,a worm and ate it.,saw,tells makes laughed heard made found gave took went came ran ate lost told won fell hid got left flew swam slept jumped wants needs knows leaves claws read,2
+v2ran1,Ponyta,faster than the bus.,ran,tells makes laughed heard made found gave took went came saw ate lost told won fell hid got left flew swam slept jumped wants needs knows leaves claws read,2
+v2ate1,Snorlax,ten big pizzas.,ate,tells makes laughed heard made found gave took went came saw ran lost told won fell hid got left flew swam slept jumped wants needs knows leaves claws read,2
+v2lost1,Cubone,its bone.,lost,tells makes laughed heard made found gave took went came saw ran ate told won fell hid got left flew swam slept jumped wants needs knows leaves claws read,2
+v2told1,Ash,Meowth to stop.,told,tells makes laughed heard made found gave took went came saw ran ate lost won fell hid got left flew swam slept jumped wants needs knows leaves claws read,2
+v2won1,Machop,the big fight.,won,tells makes laughed heard made found gave took went came saw ran ate lost told fell hid got left flew swam slept jumped wants needs knows leaves claws read,2
+v2fell1,Slowpoke,into the water.,fell,tells makes laughed heard made found gave took went came saw ran ate lost told won hid got left flew swam slept jumped wants needs knows leaves claws read,2
+v2hid1,Diglett,under the ground.,hid,tells makes laughed heard made found gave took went came saw ran ate lost told won fell got left flew swam slept jumped wants needs knows leaves claws read,2
+v2got1,Eevee,wet in the rain.,got,tells makes laughed heard made found gave took went came saw ran ate lost told won fell hid left flew swam slept jumped wants needs knows leaves claws read,2
+v2left1,Abra,before we said hi.,left,tells makes laughed heard made found gave took went came saw ran ate lost told won fell hid got flew swam slept jumped wants needs knows leaves claws read,2
+v2flew1,Charizard,over the hills.,flew,tells makes laughed heard made found gave took went came saw ran ate lost told won fell hid got left swam slept jumped wants needs knows leaves claws read,2
+v2flew2,Zubat,out of the cave.,flew,tells makes laughed heard made found gave took went came saw ran ate lost told won fell hid got left swam slept jumped wants needs knows leaves claws read,2
+v2swam1,Goldeen,up the river.,swam,tells makes laughed heard made found gave took went came saw ran ate lost told won fell hid got left flew slept jumped wants needs knows leaves claws read,2
+v2slept1,Snorlax,on the road all day.,slept,tells makes laughed heard made found gave took went came saw ran ate lost told won fell hid got left flew swam jumped wants needs knows leaves claws read,2
+v2jumped1,Mankey,onto the roof.,jumped,tells makes laughed heard made found gave took went came saw ran ate lost told won fell hid got left flew swam slept wants needs knows leaves claws read,2
+v2wants1,Pikachu,to eat more apples.,wants,tells makes laughed heard made found gave took went came saw ran ate lost told won fell hid got left flew swam slept jumped needs knows leaves claws read,2
+v2needs1,Magikarp,water to live.,needs,tells makes laughed heard made found gave took went came saw ran ate lost told won fell hid got left flew swam slept jumped wants knows leaves claws read,2
+v2knows1,Alakazam,the answer.,knows,tells makes laughed heard made found gave took went came saw ran ate lost told won fell hid got left flew swam slept jumped wants needs leaves claws read,2
+v2slow1,Slowpoke is late. It is very,.,slow,strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster,2
+v2strong1,Machamp lifts trucks. It is,.,strong,slow sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster never always almost still again together slowly soon outside too home,2
+v2sleepy1,Snorlax yawns. It is,.,sleepy,slow strong loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster never always almost still again together slowly soon outside too home,2
+v2loud1,Electrode makes a,boom!,loud,slow strong sleepy quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster,2
+v2quiet1,Be,", or you will wake Snorlax.",quiet,slow strong sleepy loud brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster never always almost still again together slowly soon outside too home,2
+v2brave1,Be,if you see Gyarados.,brave,slow strong sleepy loud quiet hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster never always almost still again together slowly soon outside too home,2
+v2hungry1,"Snorlax ate, but it is still",.,hungry,slow strong sleepy loud quiet brave angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster outside home lost,2
+v2angry1,Primeape has an,face.,angry,slow strong sleepy loud quiet brave hungry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster open,2
+v2silly1,Psyduck wears a,hat.,silly,slow strong sleepy loud quiet brave hungry angry fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster rain flower shell,2
+v2fast1,Dodrio can run very,.,fast,slow strong sleepy loud quiet brave hungry angry silly tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster slowly soon near,2
+v2tiny1,Caterpie has,feet.,tiny,slow strong sleepy loud quiet brave hungry angry silly fast soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster every more both many all some any his her their our its each got,2
+v2soft1,Clefairy has,pink fur.,soft,slow strong sleepy loud quiet brave hungry angry silly fast tiny heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster every more both many all some any his her their our its each got,2
+v2heavy1,Golem is too,to lift.,heavy,slow strong sleepy loud quiet brave hungry angry silly fast tiny soft dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster,2
+v2dark1,Zubat lives in a,cave.,dark,slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster rock water fire,2
+v2wet1,Poliwag gets,in the pond.,wet,slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark clean kind warm new old round sharp sticky tall long scary small weak bigger faster never always almost still again together slowly soon outside too water lunch lost down it him her us them me some more,2
+v2clean1,Muk is dirty. It is never,.,clean,slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet kind warm new old round sharp sticky tall long scary small weak bigger faster never always almost still again together slowly soon outside too home,2
+v2kind1,Chansey is,to sick Pokémon.,kind,slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean warm new old round sharp sticky tall long scary small weak bigger faster never always almost still again together slowly soon outside too home near,2
+v2warm1,Charmander's tail keeps us,.,warm,slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind new old round sharp sticky tall long scary small weak bigger faster never always almost still again together slowly soon outside too home,2
+v2new1,Pikachu sleeps in a,bed.,new,slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm old round sharp sticky tall long scary small weak bigger faster flower car rock water,2
+v2old1,Omanyte is a very,Pokémon.,old,slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new round sharp sticky tall long scary small weak bigger faster,2
+v2round1,Voltorb is,like a ball.,round,slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old sharp sticky tall long scary small weak bigger faster never always almost still again together slowly soon outside too home,2
+v2sharp1,Scyther's blades are very,.,sharp,slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sticky tall long scary small weak bigger faster,2
+v2sticky1,Grimer is wet and,.,sticky,slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp tall long scary small weak bigger faster,2
+v2tall1,Exeggutor is as,as a tree.,tall,slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky long scary small weak bigger faster still,2
+v2long1,Ekans is,like a rope.,long,slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall scary small weak bigger faster never always almost still again together slowly soon outside too home,2
+v2scary1,Gengar has a,smile.,scary,slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long small weak bigger faster,2
+v2small1,Ditto can be big or,.,small,slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary weak bigger faster,2
+v2weak1,Magikarp can't win. It is too,.,weak,slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small bigger faster,2
+v2bigger1,Onix is,than Pikachu.,bigger,slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak faster never always almost still again together slowly soon outside too home more,2
+v2faster1,Rapidash is,than a car.,faster,slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger never always almost still again together slowly soon outside too home more,2
+v2about1,Meowth makes a joke,Jynx.,about,under over with behind into for from before after of between to near down on,2
+v2about2,Ash told a story,Mew.,about,under over with behind into for from before after of between to near down on,2
+v2under1,Diglett digs,the ground.,under,about over with behind into for from before after of between to near down on all,2
+v2over1,Pidgeot flies,the clouds.,over,about under with behind into for from before after of between to near down on,2
+v2with1,Eevee plays,Vulpix.,with,about under over behind into for from before after of between to near down on,2
+v2behind1,Gastly hid,the door.,behind,about under over with into for from before after of between to near down on outside,2
+v2into1,Seel dives,the cold sea.,into,about under over with behind for from before after of between to near down on,2
+v2for1,Chansey has an egg,you.,for,about under over with behind into from before after of between to near down on,2
+v2for2,This gift is,Clefairy.,for,about under over with behind into from before after of between to near down on his her our their its,2
+v2from1,Pikachu ran away,Ekans.,from,about under over with behind into for before after of between to near down on,2
+v2before1,Snorlax eats a snack,bed.,before,about under over with behind into for from after of between to near down on until,2
+v2after1,Ivysaur comes,Bulbasaur.,after,about under over with behind into for from before of between to near down on,2
+v2before2,Ivysaur comes,Venusaur.,before,about under over with behind into for from after of between to near down on,2
+v2of1,Meowth's bag is full,coins.,of,about under over with behind into for from before after between to near down on,2
+v2of2,Onix is made,rocks.,of,about under over with behind into for from before after between to near down on,2
+v2between1,Pikachu sits,Ash and Misty.,between,about under over with behind into for from before after of to near down on,2
+v2to1,Magnemite sticks,metal.,to,about under over with behind into for from before after of between near down on,2
+v2near1,Abra sits,the fire.,near,about under over with behind into for from before after of between to down on outside,2
+v2down1,Voltorb rolled,the hill.,down,about under over with behind into for from before after of between to near on,2
+v2over2,Fearow flew right,my head!,over,about under with behind into for from before after of between to near down on,2
+v2of3,Vulpix is afraid,water.,of,about under over with behind into for from before after between to near down on,2
+v2on1,Butterfree lands,a flower.,on,about under over with behind into for from before after of between to near down,2
+v2never1,Snorlax,says no to food.,never,always almost still again together slowly soon outside too,2
+v2never2,Magikarp,wins a fight.,never,always almost still again together slowly soon outside too,2
+v2always1,Psyduck's head,hurts.,always,never almost still again together slowly soon outside too,2
+v2never3,Charmander's fire must,go out.,never,always almost still again together slowly soon outside too all,2
+v2almost1,Pidgey is,ready to fly.,almost,never always still again together slowly soon outside too slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster so all more,2
+v2still1,It's noon! Is Snorlax,asleep?,still,never always almost again together slowly soon outside too slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster so,2
+v2again1,Oh no! Slowpoke fell down,!,again,never always almost still together slowly soon outside too it him her us them me joke friend water rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster,2
+v2again2,Tell that Gengar joke,!,again,never always almost still together slowly soon outside too it him her us them me joke friend water rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster,2
+v2together1,Doduo's two heads work,.,together,never always almost still again slowly soon outside too it him her us them me joke friend water rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster more,2
+v2slowly1,Slowpoke walks very,.,slowly,never always almost still again together soon outside too it him her us them me joke friend water rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster,2
+v2soon1,Metapod will be Butterfree,.,soon,never always almost still again together slowly outside too it him her us them me joke friend water rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster,2
+v2outside1,Vulpix wants to play,.,outside,never always almost still again together slowly soon too it him her us them me joke friend water rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster make find give ride hide climb catch share throw think draw tell laugh bring open wash push pull wait walk build hold carry teach win read write take more on some,2
+v2too1,Seel can swim. Lapras can,.,too,never always almost still again together slowly soon outside it him her us them me joke friend water rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster make find give ride hide climb catch share throw think draw tell laugh bring open wash push pull wait walk build hold carry teach win read write take,2
+v2every1,Ash feeds Pikachu,day.,every,more both many all some any his her their our its each slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster,2
+v2more1,Pikachu wants one,snack.,more,every both many all some any his her their our its each slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster,2
+v2both1,Look at,of Doduo's heads.,both,every more many all some any his her their our its each slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster,2
+v2many1,Ninetales has so,tails!,many,every more both all some any his her their our its each slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster,2
+v2all1,Snorlax ate,of the food.,all,every more both many some any his her their our its each slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster,2
+v2some1,Ash gave Eevee,milk.,some,every more both many all any his her their our its each slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster,2
+v2any1,Voltorb does not have,legs.,any,every more both many all some his her their our its each slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster,2
+v2his1,Ash put Pikachu on,back.,his,every more both many all some any her their our its each slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster,2
+v2her1,Jynx brushed,long hair.,her,every more both many all some any his their our its each slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster,2
+v2their1,Seel and Lapras love,lake.,their,every more both many all some any his her our its each slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster,2
+v2our1,Pikachu came to,house.,our,every more both many all some any his her their its each slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster,2
+v2its1,Cubone sleeps with,bone.,its,every more both many all some any his her their our each slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster,2
+v2more2,Exeggcute has,than one egg.,more,every both many all some any his her their our its each slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster,2
+v2each1,Krabby has a claw on,side.,each,every more both many all some any his her their our its slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster left,2
+v2it1,Gyarados is mad. Run from,!,it,him her us them me joke friend water rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball never always almost still again together slowly soon outside too every more both many all some any his their our its each,2
+v2him1,Ash fell. Pikachu helped,.,him,it her us them me joke friend water rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball never always almost still again together slowly soon outside too every more both many all some any his their our its each push pull carry climb win,2
+v2her2,Misty is sad. Psyduck hugs,.,her,it him us them me joke friend water rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball never always almost still again together slowly soon outside too every more both many all some any his their our its each,2
+v2us1,Zubat flew right past,.,us,it him her them me joke friend water rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball never always almost still again together slowly soon outside too every more both many all some any his their our its each,2
+v2them1,Ash has two Pidgey. He feeds,.,them,it him her us me joke friend water rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball never always almost still again together slowly soon outside too every more both many all some any his their our its each,2
+v2me1,I lost Eevee. Help,look!,me,it him her us them joke friend water rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball never always almost still again together slowly soon outside too every more both many all some any his their our its each,2
+v2because1,Snorlax naps,it ate a lot.,because,but so if when or until before after where why how who what,2
+v2because2,Psyduck is sad,its head hurts.,because,but so if when or until before after where why how who what,2
+v2because3,Ponyta is hot,it is on fire.,because,but so if when or until before after where why how who what,2
+v2but1,Pikachu is small,strong.,but,because so if when or until before after where why how who what,2
+v2but2,"Magikarp jumps,",it can't fly.,but,because so if when or until before after where why how who what still,2
+v2but3,"Slowpoke tries,",it is too slow.,but,because so if when or until before after where why how who what still,2
+v2so1,"Zubat can't see,",it listens.,so,because but if when or until before after where why how who what still,2
+v2so2,"Vulpix got wet,",it is sad.,so,because but if when or until before after where why how who what still,2
+v2if1,Squirtle will help,you ask it.,if,because but so when or until before after where why how who what,2
+v2when1,Gengar laughs,you get scared.,when,because but so if or until before after where why how who what,2
+v2or1,Is Ditto big,small?,or,because but so if when until before after where why how who what,2
+v2or2,Do you like Seel,Lapras?,or,because but so if when until before after where why how who what about under over with behind into for from of between to near down on,2
+v2until1,Jigglypuff sings,you sleep.,until,because but so if when or before after where why how who what,2
+v2could1,Mewtwo,read your mind.,could,should would must can't never always almost still again together slowly soon outside too,2
+v2should1,You,not poke Snorlax.,should,could would must can't never always almost still again together slowly soon outside too,2
+v2would1,Ash,like to meet Mew.,would,could should must can't never always almost still again together slowly soon outside too,2
+v2must1,Charmander,stay dry.,must,could should would can't never always almost still again together slowly soon outside too,2
+v2cant1,Onix is so big it,fit inside.,can't,could should would must never always almost still again together slowly soon outside too,2
+v2where1,Do you know,Mew lives?,where,why how who what because but so if when or until before after,2
+v2why1,Ash asked,Psyduck was sad.,why,where how who what because but so if when or until before after,2
+v2how1,Show me,Ditto can change.,how,where why who what because but so if when or until before after,2
+v2who1,I know,ate the cake: Snorlax!,who,where why how what because but so if when or until before after,2
+v2what1,Guess,is in the grass. Oddish!,what,where why how who because but so if when or until before after it,2
+v2book1,I read a,at bedtime.,book,joke friend water rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower rain home shoes door lunch hand name bus car game ball,2
+v2rain1,Take a coat. I hear,.,rain,joke friend water rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book home shoes door lunch hand name bus car game ball it him her us them me every more both many all some any his their our its each never always almost still again together slowly soon outside too,2
+v2home1,It's late. Let's go,.,home,joke friend water rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain shoes door lunch hand name bus car game ball it him her us them me every more both many all some any his their our its each never always almost still again together slowly soon outside too make find give ride hide climb catch share throw think draw tell laugh bring open wash push pull wait walk build hold carry teach win read write take on down over under,2
+v2shoes1,Tie your,so you don't trip.,shoes,joke friend water rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home door lunch hand name bus car game ball,2
+v2door1,Please shut the,.,door,joke friend water rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes lunch hand name bus car game ball,2
+v2lunch1,I ate a sandwich for,.,lunch,joke friend water rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door hand name bus car game ball it him her us them me every more both many all some any his their our its each never always almost still again together slowly soon outside too,2
+v2hand1,Raise your,to talk.,hand,joke friend water rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch name bus car game ball,2
+v2name1,Write your,at the top.,name,joke friend water rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand bus car game ball,2
+v2bus1,The yellow,takes us to school.,bus,joke friend water rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name car game ball,2
+v2car1,Dad drives a fast,.,car,joke friend water rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus game ball,2
+v2game1,We played a board,.,game,joke friend water rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car ball,2
+v2ball1,Kick the,to me.,ball,joke friend water rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game,2
+v2friend3,You are a good,to me.,friend,joke water rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball catch,2
+v2moon2,The,comes out at night.,moon,joke friend water rock song tail nap fire egg bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball dark,2
+v2joke4,Grandpa told a funny,.,joke,friend water rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball,2
+v2egg2,The hen sat on an,.,egg,joke friend water rock song tail nap fire moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball,2
+v2water3,Plants need sun and,.,water,joke friend rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball it him her us them me every more both many all some any his their our its each never always almost still again together slowly soon outside too,2
+v2tail3,The dog wags its,.,tail,joke friend water rock song nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball,2
+v2nap3,The baby took a,.,nap,joke friend water rock song tail fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball walk ride wash climb,2
+v2bed2,I jump into,and go to sleep.,bed,joke friend water rock song tail nap fire egg moon wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball it him her us them me every more both many all some any his their our its each never always almost still again together slowly soon outside too,2
+v2read1,I can,this book to you.,read,make find give ride hide climb catch share throw think draw tell laugh bring open wash push pull wait walk build hold carry teach win write take clean warm wet hand nap name water,2
+v2write1,Use a pencil to,your name.,write,make find give ride hide climb catch share throw think draw tell laugh bring open wash push pull wait walk build hold carry teach win read take clean warm wet hand nap name water,2
+v2ride2,I can,my bike to school.,ride,make find give hide climb catch share throw think draw tell laugh bring open wash push pull wait walk build hold carry teach win read write take clean warm wet hand nap name water,2
+v2climb2,Let's,up the ladder.,climb,make find give ride hide catch share throw think draw tell laugh bring open wash push pull wait walk build hold carry teach win read write take clean warm wet hand nap name water,2
+v2catch2,Can you,the ball?,catch,make find give ride hide climb share throw think draw tell laugh bring open wash push pull wait walk build hold carry teach win read write take clean warm wet hand nap name water,2
+v2share2,Please,your toys with me.,share,make find give ride hide climb catch throw think draw tell laugh bring open wash push pull wait walk build hold carry teach win read write take clean warm wet hand nap name water,2
+v2draw2,Let's,a cat with a red pen.,draw,make find give ride hide climb catch share throw think tell laugh bring open wash push pull wait walk build hold carry teach win read write take clean warm wet hand nap name water,2
+v2tell2,Can you,me a story?,tell,make find give ride hide climb catch share throw think draw laugh bring open wash push pull wait walk build hold carry teach win read write take clean warm wet hand nap name water,2
+v2laugh2,Don't,at my funny hat.,laugh,make find give ride hide climb catch share throw think draw tell bring open wash push pull wait walk build hold carry teach win read write take clean warm wet hand nap name water joke,2
+v2bring2,Don't forget to,your lunch.,bring,make find give ride hide climb catch share throw think draw tell laugh open wash push pull wait walk build hold carry teach win read write take clean warm wet hand nap name water,2
+v2open2,Use the key to,the door.,open,make find give ride hide climb catch share throw think draw tell laugh bring wash push pull wait walk build hold carry teach win read write take clean warm wet hand nap name water,2
+v2wash2,You must,your hands.,wash,make find give ride hide climb catch share throw think draw tell laugh bring open push pull wait walk build hold carry teach win read write take clean warm wet hand nap name water,2
+v2push2,Help me,the swing.,push,make find give ride hide climb catch share throw think draw tell laugh bring open wash pull wait walk build hold carry teach win read write take about under over with behind into for from before after of between to near down on clean warm wet hand nap name water,2
+v2pull2,Two dogs,the sled.,pull,make find give ride hide climb catch share throw think draw tell laugh bring open wash push wait walk build hold carry teach win read write take tells makes laughed heard made found gave took went came saw ran ate lost told won fell hid got left flew swam slept jumped wants needs knows clean warm wet hand nap name water on under near behind with,2
+v2wait2,We had to,in line.,wait,make find give ride hide climb catch share throw think draw tell laugh bring open wash push pull walk build hold carry teach win read write take clean warm wet hand nap name water,2
+v2walk2,Hold my hand when we,.,walk,make find give ride hide climb catch share throw think draw tell laugh bring open wash push pull wait build hold carry teach win read write take clean warm wet hand nap name water,2
+v2build2,Let's,a fort with boxes.,build,make find give ride hide climb catch share throw think draw tell laugh bring open wash push pull wait walk hold carry teach win read write take clean warm wet hand nap name water,2
+v2hold2,Will you,my hand?,hold,make find give ride hide climb catch share throw think draw tell laugh bring open wash push pull wait walk build carry teach win read write take clean warm wet hand nap name water,2
+v2find3,I can't,my other sock.,find,make give ride hide climb catch share throw think draw tell laugh bring open wash push pull wait walk build hold carry teach win read write take clean warm wet hand nap name water,2
+v2make3,Mom will,a cake.,make,find give ride hide climb catch share throw think draw tell laugh bring open wash push pull wait walk build hold carry teach win read write take clean warm wet hand nap name water,2
+v2give2,Did you,the dog a bone?,give,make find ride hide climb catch share throw think draw tell laugh bring open wash push pull wait walk build hold carry teach win read write take clean warm wet hand nap name water,2
+v2take1,Did you,a bath?,take,make find give ride hide climb catch share throw think draw tell laugh bring open wash push pull wait walk build hold carry teach win read write clean warm wet hand nap name water,2
+v2think2,Stop and,before you cross.,think,make find give ride hide climb catch share throw draw tell laugh bring open wash push pull wait walk build hold carry teach win read write take clean warm wet hand nap name water,2
+v2win2,We tried hard to,the game.,win,make find give ride hide climb catch share throw think draw tell laugh bring open wash push pull wait walk build hold carry teach read write take clean warm wet hand nap name water,2
+v2found3,I,a dollar on the ground.,found,tells makes laughed heard made gave took went came saw ran ate lost told won fell hid got left flew swam slept jumped wants needs knows make find give ride hide climb catch share throw think draw tell laugh bring open wash push pull wait walk build hold carry teach win read write take leaves claws,2
+v2made2,Dad,pancakes for us.,made,tells makes laughed heard found gave took went came saw ran ate lost told won fell hid got left flew swam slept jumped wants needs knows leaves claws read,2
+v2gave2,She,me half her cookie.,gave,tells makes laughed heard made found took went came saw ran ate lost told won fell hid got left flew swam slept jumped wants needs knows leaves claws read,2
+v2took2,I,the bus to school.,took,tells makes laughed heard made found gave went came saw ran ate lost told won fell hid got left flew swam slept jumped wants needs knows make find give ride hide climb catch share throw think draw tell laugh bring open wash push pull wait walk build hold carry teach win read write take leaves claws,2
+v2went3,We,to the zoo last week.,went,tells makes laughed heard made found gave took came saw ran ate lost told won fell hid got left flew swam slept jumped wants needs knows make find give ride hide climb catch share throw think draw tell laugh bring open wash push pull wait walk build hold carry teach win read write take leaves claws,2
+v2came2,Grandma,to my party.,came,tells makes laughed heard made found gave took went saw ran ate lost told won fell hid got left flew swam slept jumped wants needs knows leaves claws read,2
+v2saw2,I,a rainbow in the sky.,saw,tells makes laughed heard made found gave took went came ran ate lost told won fell hid got left flew swam slept jumped wants needs knows make find give ride hide climb catch share throw think draw tell laugh bring open wash push pull wait walk build hold carry teach win read write take leaves claws,2
+v2ran2,The cat,up the tree.,ran,tells makes laughed heard made found gave took went came saw ate lost told won fell hid got left flew swam slept jumped wants needs knows leaves claws read,2
+v2ate2,The mouse,all the cheese.,ate,tells makes laughed heard made found gave took went came saw ran lost told won fell hid got left flew swam slept jumped wants needs knows leaves claws read,2
+v2lost2,I,my first tooth!,lost,tells makes laughed heard made found gave took went came saw ran ate told won fell hid got left flew swam slept jumped wants needs knows make find give ride hide climb catch share throw think draw tell laugh bring open wash push pull wait walk build hold carry teach win read write take leaves claws clean,2
+v2told2,Mom,me to clean up.,told,tells makes laughed heard made found gave took went came saw ran ate lost won fell hid got left flew swam slept jumped wants needs knows leaves claws read,2
+v2won2,Our team,the game!,won,tells makes laughed heard made found gave took went came saw ran ate lost told fell hid got left flew swam slept jumped wants needs knows leaves claws read,2
+v2fell2,The leaf,off the tree.,fell,tells makes laughed heard made found gave took went came saw ran ate lost told won hid got left flew swam slept jumped wants needs knows leaves claws read,2
+v2got2,I,a bike for my birthday.,got,tells makes laughed heard made found gave took went came saw ran ate lost told won fell hid left flew swam slept jumped wants needs knows make find give ride hide climb catch share throw think draw tell laugh bring open wash push pull wait walk build hold carry teach win read write take leaves claws,2
+v2left2,He,his hat on the bus.,left,tells makes laughed heard made found gave took went came saw ran ate lost told won fell hid got flew swam slept jumped wants needs knows leaves claws read,2
+v2flew3,The plane,over my house.,flew,tells makes laughed heard made found gave took went came saw ran ate lost told won fell hid got left swam slept jumped wants needs knows leaves claws read,2
+v2slept2,I,in a tent last night.,slept,tells makes laughed heard made found gave took went came saw ran ate lost told won fell hid got left flew swam jumped wants needs knows make find give ride hide climb catch share throw think draw tell laugh bring open wash push pull wait walk build hold carry teach win read write take leaves claws nap,2
+v2jumped2,The frog,into the pond.,jumped,tells makes laughed heard made found gave took went came saw ran ate lost told won fell hid got left flew swam slept wants needs knows leaves claws read,2
+v2needs2,A baby,a lot of sleep.,needs,tells makes laughed heard made found gave took went came saw ran ate lost told won fell hid got left flew swam slept jumped wants knows leaves claws read,2
+v2knows2,My teacher,my name.,knows,tells makes laughed heard made found gave took went came saw ran ate lost told won fell hid got left flew swam slept jumped wants needs leaves claws read,2
+v2slow2,A snail is very,.,slow,strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster,2
+v2loud2,The fire truck is too,!,loud,slow strong sleepy quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster near,2
+v2quiet2,Please be,. The baby naps.,quiet,slow strong sleepy loud brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster never always almost still again together slowly soon outside too home near,2
+v2hungry2,I missed lunch. I am,.,hungry,slow strong sleepy loud quiet brave angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster never always almost still again together slowly soon outside too home,2
+v2soft2,My pillow is big and,.,soft,slow strong sleepy loud quiet brave hungry angry silly fast tiny heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster,2
+v2heavy2,The big rock is very,.,heavy,slow strong sleepy loud quiet brave hungry angry silly fast tiny soft dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster near,2
+v2dark2,It gets,at night.,dark,slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster home rain water lost outside still,2
+v2wet2,Use a towel if you are,.,wet,slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark clean kind warm new old round sharp sticky tall long scary small weak bigger faster never always almost still again together slowly soon outside too home,2
+v2clean2,I picked up. My room is,.,clean,slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet kind warm new old round sharp sticky tall long scary small weak bigger faster never always almost still again together slowly soon outside too home,2
+v2warm2,A coat keeps me,.,warm,slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind new old round sharp sticky tall long scary small weak bigger faster never always almost still again together slowly soon outside too home,2
+v2tiny2,An ant is a,bug.,tiny,slow strong sleepy loud quiet brave hungry angry silly fast soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster,2
+v2round2,A wheel is,", not flat.",round,slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old sharp sticky tall long scary small weak bigger faster never always almost still again together slowly soon outside too home,2
+v2sharp2,Be careful! The knife is,.,sharp,slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sticky tall long scary small weak bigger faster never always almost still again together slowly soon outside too home near,2
+v2sleepy2,I yawn when I am,.,sleepy,slow strong loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster never always almost still again together slowly soon outside too home,2
+v2bigger2,A horse is,than a dog.,bigger,slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak faster never always almost still again together slowly soon outside too home more,2
+v2tall2,The giraffe is so,!,tall,slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky long scary small weak bigger faster near,2
+v2before3,Brush your teeth,bed.,before,about under over with behind into for from after of between to near down on until,2
+v2after2,We go out to play,lunch.,after,about under over with behind into for from before of between to near down on until,2
+v2under2,My sock is,the bed.,under,about over with behind into for from before after of between to near down on outside,2
+v2over3,The cow jumped,the moon.,over,about under with behind into for from before after of between to near down on,2
+v2behind2,I hid,the couch.,behind,about under over with into for from before after of between to near down on outside,2
+v2from2,I got a card,Grandma.,from,about under over with behind into for before after of between to near down on,2
+v2with2,Eat your soup,a spoon.,with,about under over behind into for from before after of between to near down on,2
+v2for3,I made a card,Mom.,for,about under over with behind into from before after of between to near down on,2
+v2of4,Have a glass,milk.,of,about under over with behind into for from before after between to near down on,2
+v2about3,I read a book,sharks.,about,under over with behind into for from before after of between to near down on,2
+v2between2,Sit,Mom and Dad.,between,about under over with behind into for from before after of to near down on still together,2
+v2into2,Pour the milk,the cup.,into,about under over with behind for from before after of between to near down on,2
+v2down2,Dad ran,the steps.,down,about under over with behind into for from before after of between to near on outside,2
+v2on2,Put the lid,the jar.,on,about under over with behind into for from before after of between to near down outside,2
+v2always2,I,say please.,always,never almost still again together slowly soon outside too could should would must can't,2
+v2never4,You should,play with fire.,never,always almost still again together slowly soon outside too all both,2
+v2again3,I liked it. Read it,!,again,never always almost still together slowly soon outside too it him her us them me joke friend water rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster more all,2
+v2together2,Let's clean up,.,together,never always almost still again slowly soon outside too it him her us them me joke friend water rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster more some after before,2
+v2outside2,It's sunny. Let's play,.,outside,never always almost still again together slowly soon too it him her us them me joke friend water rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster make find give ride hide climb catch share throw think draw tell laugh bring open wash push pull wait walk build hold carry teach win read write take more on some,2
+v2soon2,We will be there,.,soon,never always almost still again together slowly outside too it him her us them me joke friend water rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster after before,2
+v2almost2,It's,time for bed.,almost,never always still again together slowly soon outside too about near his her our their nap lunch,2
+v2too2,Dad has a hat. I have one,.,too,never always almost still again together slowly soon outside it him her us them me joke friend water rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster more on left,2
+v2still2,Is it,raining?,still,never always almost again together slowly soon outside too,2
+v2slowly2,Turtles walk,.,slowly,never always almost still again together soon outside too it him her us them me joke friend water rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster more on down over,2
+v2every2,I brush my teeth,day.,every,more both many all some any his her their our its each slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster,2
+v2many2,How,cookies did you eat?,many,every more both all some any his her their our its each slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster,2
+v2some2,Can I have,juice?,some,every more both many all any his her their our its each slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster,2
+v2all2,Did you eat,of the cake?,all,every more both many some any his her their our its each slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster,2
+v2both2,I washed,of my hands.,both,every more many all some any his her their our its each slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster,2
+v2any2,We don't have,milk left.,any,every more both many all some his her their our its each slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster,2
+v2his2,Ben lost,hat.,his,every more both many all some any her their our its each slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster,2
+v2her3,Mia rides,bike.,her,every more both many all some any his their our its each slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster,2
+v2their2,The kids put on,coats.,their,every more both many all some any his her our its each slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster rain,2
+v2our2,We love,dog.,our,every more both many all some any his her their its each slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster,2
+v2each2,Give,kid one cookie.,each,every more both many all some any his her their our its slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster,2
+v2its2,The bird sat in,nest.,its,every more both many all some any his her their our each slow strong sleepy loud quiet brave hungry angry silly fast tiny soft heavy dark wet clean kind warm new old round sharp sticky tall long scary small weak bigger faster,2
+v2him2,Grandpa is here! Hug,.,him,it her us them me joke friend water rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball never always almost still again together slowly soon outside too every more both many all some any his their our its each,2
+v2her4,Mom is here! Wave at,.,her,it him us them me joke friend water rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball never always almost still again together slowly soon outside too every more both many all some any his their our its each,2
+v2me2,I am stuck. Help,", please!",me,it him her us them joke friend water rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball never always almost still again together slowly soon outside too every more both many all some any his their our its each push pull carry climb,2
+v2them2,My toys fell. Pick,up.,them,it him her us me joke friend water rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball never always almost still again together slowly soon outside too every more both many all some any his their our its each,2
+v2us2,We sat down. Dad read to,.,us,it him her them me joke friend water rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball never always almost still again together slowly soon outside too every more both many all some any his their our its each,2
+v2it2,My kite broke. Can you fix,?,it,him her us them me joke friend water rock song tail nap fire egg moon bed wings shell bone coin claws leaves spoon seeds flower book rain home shoes door lunch hand name bus car game ball never always almost still again together slowly soon outside too every more both many all some any his their our its each,2
+v2because4,I wore boots,it rained.,because,but so if when or until before after where why how who what,2
+v2because5,I'm late,I missed the bus.,because,but so if when or until before after where why how who what,2
+v2but4,I like peas,not beans.,but,because so if when or until before after where why how who what,2
+v2so3,"It was hot,",we swam.,so,because but if when or until before after where why how who what still again together outside,2
+v2if2,You can play,you clean up.,if,because but so when or until before after where why how who what,2
+v2when2,Call me,you get home.,when,because but so if or until before after where why how who what,2
+v2or3,Do you want milk,juice?,or,because but so if when until before after where why how who what about under over with behind into for from of between to near down on,2
+v2until2,Stay here,I come back.,until,because but so if when or before after where why how who what,2
+v2before4,Look both ways,you cross.,before,because but so if when or until after where why how who what,2
+v2after3,We eat cake,we sing.,after,because but so if when or until before where why how who what,2
+v2must2,You,wear a helmet.,must,could should would can't never always almost still again together slowly soon outside too all both each,2
+v2would2,I,"like some milk, please.",would,could should must can't never always almost still again together slowly soon outside too,2
+v2could2,It was so dark I,not see.,could,should would must can't never always almost still again together slowly soon outside too,2
+v2cant2,A fish,live on land.,can't,could should would must never always almost still again together slowly soon outside too,2
+v2where2,I don't know,my hat is.,where,why how who what because but so if when or until before after,2
+v2why2,Tell me,you are sad.,why,where how who what because but so if when or until before after,2
+v2what2,Do you know,time it is?,what,where why how who because but so if when or until before after,2
+v2how2,Show me,to tie my shoe.,how,where why who what because but so if when or until before after again,2
+v2who2,Ask Mom,is at the door.,who,where why how what because but so if when or until before after,2

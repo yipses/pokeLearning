@@ -1378,6 +1378,17 @@ Build 140.
 
 Build 141.
 
+## Phase 124 — Missing words version 2, no repeats, and harder maths
+
+- **The repeats.** The owner's son was seeing the same sentences again. The list had been said to last 40 days, which was wrong: the picker was random with no memory. Simulated at a sheet a day, the first repeat came on about day 4, and by day 28 half of each sheet was old.
+- **Memory.** Printed sentences are now recorded (`plPrintRemember`, key `pokeLearningPrintHistory`), and the picker takes the least recently printed first. In 30 simulated runs the first repeat came on day 37 to 41. Reprinting by code reads the record, since picking again would skip those sentences.
+- **Version 2.** 334 new sentences replace the 323 old ones, which stay in the CSV as version 1. Slightly harder: words like *because*, *almost* and *between*, and up to 38 characters (the widest is 632px of 720). His own idea, "XXX makes a joke about YYY", became a small family of joke lines.
+- **Teacher review** by a separate agent: 127 rows gained `also_fits` words, mostly ones that do two jobs ("clean" as a verb, "leaves" as "he leaves"), and 14 were rewritten (near-repeats, and Primeape, which isn't red).
+- **Maths, a notch harder**, at the owner's request ("grade 1.25"). With a top of 20, each half has 3 easy facts instead of 6, and 9 above ten, five of them always crossing ten.
+- **Checks:** 800 sets over four maths settings break no rule, every sentence fits its line, and a set prints as 4 pages.
+
+Build 142.
+
 ## Doc roles
 
 - `Overview.md` — what the app does today. No history, no status, no plans.
