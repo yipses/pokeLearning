@@ -3141,8 +3141,8 @@
    BUMP APP_BUILD (and the date) ON EVERY CHANGE THAT SHIPS — a stale number is
    worse than none, because the whole point is telling a cached copy apart from
    a fresh one. Build 1 was PR #1, build 2 was PR #2, build 3 added this card. */
-const APP_BUILD = 141;
-const APP_BUILD_DATE = "22 Nov 2026";
+const APP_BUILD = 142;
+const APP_BUILD_DATE = "1 Jan 2027";
 
 /* Staging is the same app served under /staging/ (main branch); the real site is
    the production branch at the top. Both live on one origin, so they would share
@@ -9468,9 +9468,11 @@ let PL_PRINT_STORIES = [], PL_PRINT_SENTENCES = [];
 const PL_PRINT_CODE_CHARS = "23456789ABCDEFGHJKLMNPQRSTUVWXYZ";   // no 0/O, no 1/I
 const PL_PRINT_SETTINGS_KEY = STORE + "pokeLearningPrintSheets";
 const PL_PRINT_STORY_MAX = 90;      // characters once the slots are filled: 3 lines at 24px
-const PL_PRINT_SENTENCE_MAX = 32;   // characters with the blank: one line at 28px
+const PL_PRINT_SENTENCE_MAX = 38;   // characters with the blank: one line at 28px
 const PL_PRINT_BLANK = "______";    // what a blank counts as when measuring a sentence
 const PL_PRINT_TRIES = 50;
+const PL_PRINT_HISTORY_KEY = STORE + "pokeLearningPrintHistory";
+const PL_PRINT_HISTORY_MAX = 200;   // sets remembered: well past one trip through the sentences
 const PL_PRINT_DEFAULTS = {
   on: { maths:true, story:true, names:true, words:true },
   maths: { addMax:20, doubles:true, make10:true, subMax:20, zero:true },
@@ -9492,7 +9494,10 @@ function plPrintLoad(storyRows, sentenceRows){
     if(!s.unit) throw new Error(`${where}: no unit`);
   });
   PL_PRINT_SENTENCES = sentenceRows.map(r => ({ id: t(r.id), before: t(r.before), after: t(r.after), answer: t(r.answer),
-    also: t(r.also_fits).split(/\s+/).filter(Boolean) }));
+    also: t(r.also_fits).split(/\s+/).filter(Boolean), version: Number(r.version) || 1 }));
+  // Only the newest version prints; older ones stay in the file, retired.
+  const newest = Math.max(...PL_PRINT_SENTENCES.map(s => s.version));
+  PL_PRINT_SENTENCES = PL_PRINT_SENTENCES.filter(s => s.version === newest);
   PL_PRINT_SENTENCES.forEach(s => {
     const where = `data/print_sentences.csv ${s.id}`;
     if(!s.answer) throw new Error(`${where}: no answer`);
@@ -9540,6 +9545,29 @@ function plPrintCleanCode(v){
 const plPrintEsc = s => String(s).replace(/[&<>"]/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;" })[c]);
 const plPrintCap = s => s.charAt(0).toUpperCase() + s.slice(1).toLowerCase();
 
+/* ---- the sets already printed: [{ code, words: [{ words, ids }] }], oldest first ---- */
+function plPrintHistory(){
+  try{ const h = JSON.parse(localStorage.getItem(PL_PRINT_HISTORY_KEY)); return Array.isArray(h) ? h : []; }catch(e){ return []; }
+}
+/* Called as a set goes to the printer. Looking at a set, or making a new one,
+   uses nothing up; printing the same set again counts once. */
+function plPrintRemember(){
+  const page = plPrintSet && plPrintSet.pages.find(p => p.sheetId === "words");
+  if(!page) return;
+  const h = plPrintHistory();
+  if(h.some(x => x.code === plPrintSet.code)) return;
+  h.push({ code: plPrintSet.code, words: page.items.map(b => ({ words: b.words, ids: b.sentences.map(x => x.id) })) });
+  try{ localStorage.setItem(PL_PRINT_HISTORY_KEY, JSON.stringify(h.slice(-PL_PRINT_HISTORY_MAX))); }catch(e){}
+}
+/* A set printed before comes back as it was: its sentences are read from the
+   history, since picking again would now skip them. */
+function plPrintWordsAgain(code){
+  const was = plPrintHistory().find(h => h.code === code);
+  if(!was) return null;
+  const boxes = was.words.map(b => ({ words: b.words, sentences: b.ids.map(id => PL_PRINT_SENTENCES.find(x => x.id === id)) }));
+  return boxes.every(b => b.sentences.every(Boolean)) ? boxes : null;
+}
+
 /* ---- settings, remembered between visits ---- */
 function plPrintLoadSettings(){
   let saved = null;
@@ -9555,8 +9583,9 @@ function plPrintSaveSettings(){
 
 /* ---- Adding and Taking away, on one page ----
    12 adding facts, then 12 taking away, each in 3 columns × 4 rows and easy to
-   hard: with a top of 20, the first two rows of each have answers (or starting
-   numbers) up to 10 and the rest above it. With a
+   hard: with a top of 20, the first row of each has answers (or starting
+   numbers) up to 10 and the rest above it, five of them crossing ten (8 + 7,
+   15 − 8), which is the harder half of the facts to 20. With a
    top of 10, the facts are sorted by size and shuffled within each row. At most
    two facts with a 0, and a fact never appears twice — 3 + 5 and 5 + 3 count as
    the same fact. */
@@ -9580,7 +9609,9 @@ function plPrintPickFacts(rng, pools, ok){
   }
   return out;
 }
-const PL_PRINT_FACTS = 12, PL_PRINT_EASY = 6;   // per half: 4 rows of 3, the first 2 easy
+const PL_PRINT_FACTS = 12, PL_PRINT_EASY = 3, PL_PRINT_CROSS = 5;
+// Per half: 4 rows of 3, the first row easy, and 5 of the other 9 cross ten.
+const plPrintCrosses = f => f.op === "+" ? f.a < 10 && f.b < 10 && f.ans > 10 : f.a > 10 && f.b < 10 && f.ans < 10;
 function plPrintAddGenerate(rng, s, relax){
   const all = [];
   for(let a = 0; a <= s.max; a++) for(let b = 0; a + b <= s.max; b++){
@@ -9589,18 +9620,23 @@ function plPrintAddGenerate(rng, s, relax){
     all.push({ op:"+", a, b, ans: a + b });
   }
   const zeros = f => f.a === 0 || f.b === 0;
-  // Doubles and make-10 pairs, when they are on, get a guaranteed two each by
-  // being drawn first; the rest come from everything.
+  // Doubles and make-10 pairs, when they are on, are drawn first so they are
+  // always there: two doubles and two make-10 pairs with a top of 10, two
+  // doubles (one of them crossing ten, like 7 + 7) and one make-10 with 20.
   const want = [];
-  // With a top of 20 they are drawn from the easy rows, which come first.
-  if(s.doubles && !relax) want.push([all.filter(f => f.a === f.b && f.a > 0 && f.ans <= 10), 2]);
-  if(s.make10 && !relax) want.push([all.filter(f => f.ans === 10 && f.a !== f.b && !zeros(f)), 2]);
   const big = s.max > 10;
+  if(s.doubles && !relax) want.push([all.filter(f => f.a === f.b && f.a > 0 && f.ans <= 10), big ? 1 : 2]);
+  if(s.make10 && !relax) want.push([all.filter(f => f.ans === 10 && f.a !== f.b && !zeros(f)), big ? 1 : 2]);
   const easyN = big ? PL_PRINT_EASY : PL_PRINT_FACTS;
   const wantN = want.reduce((n, w) => n + w[1], 0);
   const pools = [...want, [all.filter(f => f.ans <= 10), easyN - wantN]];
-  // A 0 only in the easy rows: "0 + 17" is a reading trick, not an addition.
-  if(big) pools.push([all.filter(f => f.ans > 10 && !zeros(f)), PL_PRINT_FACTS - PL_PRINT_EASY]);
+  // A 0 only in the easy row: "0 + 17" is a reading trick, not an addition.
+  if(big){
+    const cross = all.filter(plPrintCrosses), twin = s.doubles ? 1 : 0;
+    if(twin) pools.push([cross.filter(f => f.a === f.b), 1]);
+    pools.push([cross, PL_PRINT_CROSS - twin],
+               [all.filter(f => f.ans > 10 && !zeros(f) && !plPrintCrosses(f)), PL_PRINT_FACTS - PL_PRINT_EASY - PL_PRINT_CROSS]);
+  }
   const picked = plPrintPickFacts(rng, pools, (f, out) => !zeros(f) || out.filter(zeros).length < 2);
   if(!picked) return null;
   if(!big) return plPrintFactRows(rng, picked, f => f.ans);
@@ -9615,7 +9651,8 @@ function plPrintSubGenerate(rng, s, relax){
   }
   const zeroAns = f => f.ans === 0, zeroB = f => f.b === 0;
   const big = s.max > 10;
-  const pools = big ? [[all.filter(f => f.a <= 10), PL_PRINT_EASY], [all.filter(f => f.a > 10 && f.b > 0 && f.ans > 0), PL_PRINT_FACTS - PL_PRINT_EASY]]
+  const pools = big ? [[all.filter(f => f.a <= 10), PL_PRINT_EASY], [all.filter(plPrintCrosses), PL_PRINT_CROSS],
+                       [all.filter(f => f.a > 10 && f.b > 0 && f.ans > 0 && !plPrintCrosses(f)), PL_PRINT_FACTS - PL_PRINT_EASY - PL_PRINT_CROSS]]
                     : [[all, PL_PRINT_FACTS]];
   const picked = plPrintPickFacts(rng, pools,
     (f, out) => (!zeroAns(f) || out.filter(zeroAns).length < 2) && (!zeroB(f) || out.filter(zeroB).length < 2));
@@ -9644,11 +9681,12 @@ function plPrintFactCheck(items, s, relax, sub){
     if(!s.doubles && items.some(f => f.a === f.b)) bad.push("a double when doubles are off");
     if(!s.make10 && items.some(f => f.ans === 10)) bad.push("a make-10 pair when they are off");
     if(!relax && s.doubles && items.filter(f => f.a === f.b && f.a > 0).length < 2) bad.push("fewer than 2 doubles");
-    if(!relax && s.make10 && items.filter(f => f.ans === 10).length < 2) bad.push("fewer than 2 make-10 pairs");
+    if(!relax && s.make10 && items.filter(f => f.ans === 10).length < (s.max > 10 ? 1 : 2)) bad.push("too few make-10 pairs");
   }
   if(!relax){
     const size = sub ? (f => f.a) : (f => f.ans);
     if(s.max > 10){
+      if(items.filter(plPrintCrosses).length !== PL_PRINT_CROSS) bad.push(`not ${PL_PRINT_CROSS} crossing ten`);
       if(items.slice(0, PL_PRINT_EASY).some(f => size(f) > 10) || items.slice(PL_PRINT_EASY).some(f => size(f) <= 10)) bad.push("not easy to hard");
     } else {
       for(let r = 3; r < PL_PRINT_FACTS; r += 3)
@@ -9827,10 +9865,16 @@ function plPrintNamesBody(items){
    sentence in data/print_sentences.csv names its answer and any other words of
    the list that would also make sense in its blank (also_fits); a box never
    holds a word that would fit another of its sentences, so every blank has one
-   answer in its box. The two boxes share no word. */
+   answer in its box. The two boxes share no word.
+
+   Printed sentences are remembered (plPrintRemember), and the picker takes the
+   ones never printed first, then those printed longest ago. Picking at random
+   brought the first repeat on about day 4 of a sheet a day. */
 function plPrintWordsGenerate(rng){
-  const used = new Set(), boxes = [];
-  const sents = plPrintShuffle(rng, PL_PRINT_SENTENCES);
+  const used = new Set(), boxes = [], last = new Map();
+  plPrintHistory().forEach((h, i) => h.words.forEach(b => b.ids.forEach(id => last.set(id, i))));
+  const age = x => last.has(x.id) ? last.get(x.id) : -1;
+  const sents = plPrintShuffle(rng, PL_PRINT_SENTENCES).sort((x, y) => age(x) - age(y));
   for(let b = 0; b < 2; b++){
     const box = [];
     for(const x of sents){
@@ -9906,7 +9950,7 @@ function plPrintMake(sheet, code, s){
 }
 function plPrintBuildSet(code, settings){
   const pages = plPrintSheets.filter(sh => settings.on[sh.id])
-    .map(sh => ({ sheetId: sh.id, items: plPrintMake(sh, code, settings[sh.id]) }))
+    .map(sh => ({ sheetId: sh.id, items: (sh.id === "words" && plPrintWordsAgain(code)) || plPrintMake(sh, code, settings[sh.id]) }))
     .filter(p => p.items);
   return { code, pages };
 }
@@ -10007,8 +10051,10 @@ $("#plPrintCode").addEventListener("input", e => {
 $("#plPrintCode").addEventListener("blur", e => { e.target.value = plPrintCode; });
 /* Fonts first, or the browser can lay out the printed pages in a fallback face. */
 $("#plPrintGo").addEventListener("click", () => {
-  (document.fonts ? document.fonts.ready : Promise.resolve()).then(() => window.print());
+  (document.fonts ? document.fonts.ready : Promise.resolve()).then(() => { plPrintRemember(); window.print(); });
 });
+// The browser's own Print command (⌘P) counts too.
+window.addEventListener("beforeprint", () => { if(document.body.dataset.screen === "sheets") plPrintRemember(); });
 window.addEventListener("resize", () => { if(document.body.dataset.screen === "sheets") plPrintFit(); });
 
 const SCREEN_CHROME = {

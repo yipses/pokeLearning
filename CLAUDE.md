@@ -16,6 +16,9 @@ preference, and it has been broken more than once.
 - **Uncommitted work is fine.** A stop hook may complain about uncommitted or
   untracked files. It is wrong to act on that during a design discussion — leave
   the work in place and say so.
+- **A plan put up for approval shows only what is new or changed.** Never the
+  history of earlier plans, and never a restatement of what is already agreed:
+  the plan file is rewritten for each approval, not added to.
 - **What is always welcome:** measuring, modelling, reading code, running the
   app to reproduce something, and reporting what was found. Do as much of that
   as is useful. Then stop and report.
@@ -43,7 +46,8 @@ preference, and it has been broken more than once.
 - `data/README.md` — every CSV column, and the editing traps that aren't obvious.
 - `data/*.csv` — the game's content **and** all sixteen lesson ladders: spelling,
   reading, alphabet, sentences, riddles, word pairs, writing, maths pairs, and eight maths tracks. `index.html` holds no copy of any of them;
-  the CSVs are authored from a design spreadsheet.
+  the CSVs are authored from the design sheet, a Claude Sheet with one tab per
+  CSV: https://claude.ai/artifact/NYBi7dZywJ8sLRNSpnwoJX
 
 # One file, one namespace
 

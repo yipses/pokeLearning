@@ -4,17 +4,16 @@ These CSVs are the source of truth for the app's Pokémon data. `index.html`
 fetches them at startup, so editing a CSV changes the app — no code change and
 no build step.
 
-**The ladders come from the design sheet** — spelling, reading, alphabet,
-sentences and all eight maths tracks, including which track unlocks which — and
-so do the Sentences trail's facts and word list (tabs *Sentence Level*,
-*Pokémon Facts*, *Sentence Words*) and the unclear-pictures list (*Unclear
-Pictures*):
+**Every file here has a tab in the design sheet**, a Claude Sheet named after
+the file (`print_sentences`, `writing_levels`, …), holding the same rows:
 
-<https://docs.google.com/spreadsheets/d/1MtlBnXPMFt3x_LpcMmWe7LIeISjoC9wJddhTM8_zbVY/edit>
+<https://claude.ai/artifact/NYBi7dZywJ8sLRNSpnwoJX>
 
-Edit there and export, rather than hand-editing the ladder CSVs, or the two
-copies drift. The other files here (roster, items, pronunciations, phonemes)
-have no upstream and are edited directly. They are plain comma-separated UTF-8 with a header row, designed
+Edit there, then the rows are copied into the CSV and shipped; a CSV edited by
+itself must be copied back to its tab, or the two copies drift. Until December
+2026 the design sheet was a Google Sheet, which some notes below still call by
+its old tab names (*Writing Level*, *Print Stories*, …); it is no longer kept
+up to date. They are plain comma-separated UTF-8 with a header row, designed
 to be opened, sorted and edited in Google Sheets or Excel and exported straight
 back.
 
@@ -284,7 +283,7 @@ Tabs *Print Stories* and *Print Sentences* in the design sheet. They are content
 | `unit` | The word after the answer line: `berries`, `Magikarp`, `Pokémon` |
 | `max_a`, `max_b` | Optional caps on the two numbers. Blank means the sheet's own top (10 or 20) |
 
-`print_sentences.csv`, 323 rows (51 answer words): 197 name a Gen 1 Pokémon and 126 are everyday sentences, about 60/40. A sheet draws from all of them alike, so the mix on a page follows those counts; keep it near 60/40 when adding rows. The answer words fall into groups by the job they do: helpers (can, will), actions (run, jump…), describing words (big, red…), place words (up, in…), my/your/the/this, we/they/you, is/was/are, numbers, and single words (has, not, said, and). Each sentence is written so only its own group fits the blank, and `also_fits` lists the rest of that group, plus any other word that would also make sense. Two traps the groups miss: a blank right after "come" also takes an action ("Come eat!"), one after "be" also takes a place ("be here"), and so does a sentence ending "is ___." or "are ___." ("A lemon is here."):
+`print_sentences.csv`, 657 rows: 323 are **version 1, retired**, and 334 are **version 2**, the ones that print. In version 2, 193 name a Gen 1 Pokémon and 141 are everyday sentences, about 60/40, over 178 answer words; a sheet draws from them all alike, so keep that mix when adding rows. The answer words fall into groups by the job they do: helpers (can, will), actions (run, jump…), describing words (big, red…), place words (up, in…), my/your/the/this, we/they/you, is/was/are, numbers, and single words (has, not, said, and). Each sentence is written so only its own group fits the blank, and `also_fits` lists the rest of that group, plus any other word that would also make sense. Two traps the groups miss: a blank right after "come" also takes an action ("Come eat!"), one after "be" also takes a place ("be here"), and so does a sentence ending "is ___." or "are ___." ("A lemon is here."):
 
 | Column | Notes |
 |---|---|
@@ -292,11 +291,12 @@ Tabs *Print Stories* and *Print Sentences* in the design sheet. They are content
 | `before`, `after` | The sentence either side of the blank. An `after` that starts with `.`, `!` or `?` goes straight after the blank with no space |
 | `answer` | The one word that goes in the blank |
 | `also_fits` | Other answer words from this file that would make sense in the blank too, separated by spaces. The sheet never puts any of them in the same box as this sentence |
+| `version` | 1, 2, 3… Only the highest version in the file prints. To retire every sentence at once, add new rows with the next number and leave the old ones in place |
 
 **Traps.**
 - A story must still read right with any numbers from 2 to 20, because they are drawn at random. Avoid "a" or "one".
 - Filled in with the longest names, a story is at most 90 characters. A longer one is quietly drawn again, so a template that is always too long never appears.
-- A sentence is at most 32 characters, counting the blank as six. The app refuses to start otherwise.
+- A sentence is at most 38 characters, counting the blank as six. The app refuses to start otherwise.
 - `also_fits` is what keeps every blank to one answer. When a sentence is added, check it against every other answer word, not only the obvious ones.
 - A Pokémon named in a story's own words (Magikarp, Pidgey) is never also used to fill a slot on the same page.
 

@@ -381,7 +381,7 @@ The ladder is `data/writing_levels.csv`; the letters' strokes, in order, are `da
 
 **Tracks open on prerequisites rather than in sequence.** Each row of `data/math_tracks.csv` names the track and level that unlocks it; one track opens from the start. **Everything open has a chance to come up**, so the ladder widens as it is climbed instead of marching through one list, and liveness is transitive — a track whose own prerequisite hasn't opened can't open the next.
 
-Which track waits on which is tuning, not spec: it is authored in [the design sheet](https://docs.google.com/spreadsheets/d/1MtlBnXPMFt3x_LpcMmWe7LIeISjoC9wJddhTM8_zbVY/edit) and read from the CSV. This document does not restate it, because a value written in two places drifts and the CSV is the one the app obeys.
+Which track waits on which is tuning, not spec: it is authored in [the design sheet](https://claude.ai/artifact/NYBi7dZywJ8sLRNSpnwoJX) and read from the CSV. This document does not restate it, because a value written in two places drifts and the CSV is the one the app obeys.
 
 | column | means |
 |---|---|
@@ -621,9 +621,10 @@ A separate, unscored, replayable mini-game reached from the Start screen:
 - **There is no answer key.** It was built and then taken out, as the family didn't need it.
 - **The page shows the real pages, scaled down.** **Print** opens the browser's print dialog with one sheet per page.
 - **Every page's footer carries a 4-character set code.** Typing a code in rebuilds that set exactly, provided the same choices are set. **Make new sheets** draws a new code.
+- **Missing words doesn't repeat itself.** Printing a set (the button or the browser's own Print) records its eight sentences in this browser, and the picker takes sentences never printed first, then those printed longest ago: about 38 days before the first repeat at a sheet a day. Looking at a set uses nothing up, and the code of a printed set brings back the same sentences. Each device keeps its own record.
 
 **The rules each sheet keeps:**
-- **Maths sheets** run easy to hard. With a top of 20, the first two rows stay at 10 or under. A sheet has at most two facts with a 0, and those sit only in the easy rows. A fact never repeats, counting 3 + 5 and 5 + 3 as the same.
+- **Maths sheets** run easy to hard. With a top of 20, the first row of each half stays at 10 or under; the other nine go above it, and five of those cross ten (7 + 7, 15 − 8). A sheet has at most two facts with a 0, and those sit only in the easy row. A fact never repeats, counting 3 + 5 and 5 + 3 as the same.
 - **Stories** use numbers of 2 or more and stay within 90 characters. No two stories on a page share a template or a Pokémon.
 - **Names** have 3 to 8 letters, shortest first, from his current generation.
 - **In Missing words**, no box holds a word that would also fit another of its blanks (the sentence file says which words those are). The two boxes share no word.
@@ -651,7 +652,7 @@ Settings are written for a parent, in plain words: no "frontier", no file names 
 
 ## 13. Data & Offline Assets
 
-All game data lives in **`data/*.csv`**, fetched and parsed at startup rather than embedded in code, so it can be maintained in a spreadsheet without touching the app. **The ladders are authored in [the design sheet](https://docs.google.com/spreadsheets/d/1MtlBnXPMFt3x_LpcMmWe7LIeISjoC9wJddhTM8_zbVY/edit)** and exported here; `data/README.md` documents every column and the editing traps. Rows may be reordered freely; the app sorts where order matters.
+All game data lives in **`data/*.csv`**, fetched and parsed at startup rather than embedded in code, so it can be maintained in a spreadsheet without touching the app. **The ladders are authored in [the design sheet](https://claude.ai/artifact/NYBi7dZywJ8sLRNSpnwoJX)** and exported here; `data/README.md` documents every column and the editing traps. Rows may be reordered freely; the app sorts where order matters.
 
 | File | Rows | Columns |
 |---|---|---|
